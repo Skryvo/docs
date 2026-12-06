@@ -4,7 +4,7 @@
 
 A workflow that writes posts in the brand's voice from a topic, waits for a person's yes, then schedules them. It uses n8n's own HTTP Request node against the [REST API](https://skryvo.ai/docs/api/overview/).
 
-Skryvo's own [n8n node](https://www.npmjs.com/package/n8n-nodes-skryvo) is published under the MIT licence and does the same steps without the HTTP settings.
+Skryvo's own [n8n node](https://n8n.io/integrations/skryvo/) is published under the MIT licence and does the same steps without the HTTP settings.
 
 ## Before you start
 

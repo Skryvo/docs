@@ -48,6 +48,7 @@ The reply:
         "title": null,
         "media_required": "none",
         "pictures": true,
+        "most_pictures": 20,
         "video": {
           "most_bytes": 524288000,
           "shortest_seconds": 3,
@@ -58,8 +59,11 @@ The reply:
         "comments": true,
         "link": "in the words",
         "options": {
-          "as_document": {
+          "document": {
             "type": "boolean"
+          },
+          "document_title": {
+            "type": "string"
           }
         },
         "must_choose": []
