@@ -34,7 +34,7 @@ The API spends the same allowance as the app. Prices and the trial are on [Plans
 |---|---|---|---|
 | Generations | 150 | 500 | 5,000 |
 | Image credits | 75 | 300 | 3,000 |
-| Brands | 2 | 5 | 10 |
+| Brands | 2 | 10 | 25 |
 | Scheduled posts waiting at once | 20 | 100 | Unlimited |
 | X posts | 30 | 100 | 1,500 |
 | Article imports | 50 | 200 | 500 |

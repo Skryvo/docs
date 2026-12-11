@@ -36,7 +36,7 @@ Edits you make to drafts can become suggestions for the voice. They show three a
 
 | | Hobby | Pro | Enterprise |
 |---|---|---|---|
-| Brands | 2 | 5 | 10 |
+| Brands | 2 | 10 | 25 |
 
 Adding a brand also uses one of the month's voice trainings. At the limit, **Add a brand** leads to Plan & billing.
 

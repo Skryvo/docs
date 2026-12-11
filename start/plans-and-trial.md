@@ -9,8 +9,8 @@ Prices are in US dollars. Every plan has every channel, the AI agent tools and t
 | Plan | Monthly | Yearly | Generations a month | Image credits | Brand voices | Scheduled posts waiting at once | X posts a month | Article imports a month | Webhook endpoints |
 |---|---|---|---|---|---|---|---|---|---|
 | Hobby | $15 | $149 | 150 | 75 | 2 | 20 | 30 | 50 | 3 |
-| Pro | $49 | $490 | 500 | 300 | 5 | 100 | 100 | 200 | 10 |
-| Enterprise | $499 | $4,990 | 5,000 | 3,000 | 10 | Unlimited | 1,500 | 500 | 25 |
+| Pro | $49 | $490 | 500 | 300 | 10 | 100 | 100 | 200 | 10 |
+| Enterprise | $499 | $4,990 | 5,000 | 3,000 | 25 | Unlimited | 1,500 | 500 | 25 |
 
 - A researched blog article uses 2 generations. A batch of social posts for several platforms uses one.
 - Article plans are free: a month holds as many as the plan has generations, and a failed plan is given back.
