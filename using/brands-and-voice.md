@@ -16,7 +16,7 @@ A brand is everything Skryvo knows about one business: how it writes, how it loo
 
 ## Set up a brand
 
-1. Open **Settings › Brands** and choose **Add a brand**. Your first brand is set up during sign-up the same way.
+1. Open **Settings › Brands** and choose **Add a brand**. Your first brand can also be set up during sign-up, the same way, by choosing **Start from my brand**.
 2. Give its website. Skryvo reads the site: its logo, colours, fonts, photos, the social accounts it links to and how it writes. No website yet? Give its social accounts, upload a logo, photos, past designs or past writing, or start from a look.
 3. Check what it found. Keep or refresh each part of the brand card, and say who is in the photos.
 4. Keep a look. Skryvo designs the brand's first posts in a few directions; the one you keep is the look every new picture wears.

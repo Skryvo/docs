@@ -1,16 +1,22 @@
 # Your first post, from sign-up to live
 
-> Sign up, let Skryvo read your brand, connect a channel, approve a post and watch it go live.
+> Sign up, then schedule a post you already have, write one with AI or start from your brand, and watch it go live.
 
 This is the shortest path from a new account to a post that is published and checked. Each step names the screen you will see.
 
 ## 1. Sign up
 
-Create an account at https://app.skryvo.ai/signup with your email, Google or Bluesky. Setup then runs four steps: **Use**, **Brand**, **Channels** and **Plan**.
+Create an account at https://app.skryvo.ai/signup with your email, Google or Bluesky. Setup opens on **Make your first post**.
 
-## 2. Tell Skryvo what you will use it for
+## 2. Pick where to start
 
-The **Use** step asks what kind of work you do (a marketing team, an agency, a shop, a blog, a freelancer). It sets what your dashboard shows first. You can change it later.
+| Choice | What happens next |
+|---|---|
+| **Schedule a post I already have** | The post writer opens with a post for you to write. Pick the channels, paste or type the post, and schedule it (step 7). Your own words use no generation. |
+| **Write a post with AI** | The post writer opens at its topic field. Give a topic, and Skryvo writes the post and designs its picture. Then schedule it (step 7). |
+| **Start from my brand** | Setup goes on to three steps: **Brand**, **Channels** and **Plan** (steps 3 to 5). |
+
+The first two choices end setup at once and start the 7-day trial on Hobby, for $0 and with no card. **Skip setup** ends setup the same way and opens your dashboard.
 
 ## 3. Let it read your brand
 
@@ -24,7 +30,7 @@ No website? Start from your social accounts, from photos you upload, or from a s
 
 ## 4. Connect a channel
 
-The **Channels** step lists every channel. Pick one and sign in on the platform's own page; Skryvo keeps the access it is given, encrypted with its own key. Telegram, Dev.to and self-hosted WordPress connect differently; each [channel page](https://skryvo.ai/docs/channels/) says how.
+The **Channels** step lists every channel. Pick one and sign in on the platform's own page; Skryvo keeps the access it is given, encrypted with its own key. Telegram, Dev.to and self-hosted WordPress connect differently; each [channel page](https://skryvo.ai/docs/channels/) says how. If you skipped the brand steps, press **Connect** in the Schedule window when you schedule your first post, or connect from **Settings › Connected Accounts**.
 
 ## 5. Start the trial
 
@@ -32,9 +38,7 @@ The **Plan** step offers Hobby and Pro, each with a 7-day free trial that costs 
 
 ## 6. Approve your first week
 
-Setup ends on your dashboard. Skryvo has drafted a first week of posts for the brand, and they wait there for your approval. Read each one, change the words if you want, and approve it. An approved post is set to go out at its time.
-
-Prefer to write it yourself? Open the social post writer and type the post: your own words use no generation. Or give a topic and let Skryvo draft one per platform.
+On the brand path, setup ends on your dashboard. Skryvo has drafted a first week of posts for the brand, and they wait there for your approval. Read each one, change the words if you want, and approve it. An approved post is set to go out at its time.
 
 ## 7. Schedule it
 
