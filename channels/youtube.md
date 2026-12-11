@@ -20,7 +20,7 @@ Source: [YouTube Data API docs](https://developers.google.com/youtube/data/refer
 
 ## Good to know
 
-- **What you can post.** Your videos and Shorts, with title, description, privacy, made-for-kids and your cover as the thumbnail.
+- **What you can post.** Your videos and Shorts, with title, description, category, privacy, made-for-kids, altered-content and paid-promotion answers, and your cover as the thumbnail.
 - **Your video, our words.** Skryvo makes no AI video; it writes everything around the one you upload.
 
 ## Connect it
@@ -50,7 +50,7 @@ A post that does not go out is marked failed on the calendar with YouTube's reas
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. Upload the video with [`add_video`](https://skryvo.ai/docs/tools/add-video/) and [`finish_video`](https://skryvo.ai/docs/tools/finish-video/), then pass `by_channel.<id>.video_id` and `youtube.made_for_kids`.
+[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. Upload the video with [`add_video`](https://skryvo.ai/docs/tools/add-video/) and [`finish_video`](https://skryvo.ai/docs/tools/finish-video/), then pass `by_channel.<id>.video_id` and `youtube.made_for_kids`. `youtube.altered` (realistic altered or synthetic content) and `youtube.paid_promotion` are sent true or false on every upload, false unless set; `youtube.category` is YouTube's category id, 22 (People & Blogs) unless set.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [YouTube on Skryvo](https://skryvo.ai/channels/youtube/).
 

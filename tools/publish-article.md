@@ -11,7 +11,7 @@
 
 ## What it does
 
-Schedules a finished article to a blog channel; Skryvo publishes it with its pictures, headings and search fields and reads it back to confirm it is live. `at` moves to the next quarter hour; omitted, about five minutes from now. `as_draft: true` sends it to the blog now as a draft to review there and returns its edit link instead. `original_url` names the article's first home so a copy credits it.
+Schedules a finished article to a blog channel; Skryvo publishes it with its pictures, headings and search fields and reads it back to confirm it is live. `at` moves to the next quarter hour; omitted, about five minutes from now. `as_draft: true` sends it to the blog now as a draft to review there and returns its edit link instead. `original_url` names the article's first home so a copy credits it. An article imported from a live address publishes on Dev.to crediting that address, but arrives on the person's own blog as a draft, and the post's `reason` says so.
 
 ## Inputs
 

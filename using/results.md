@@ -12,6 +12,7 @@ Each post published through Skryvo is read from its platform at 1 hour, 24 hours
 |---|---|
 | X, Facebook Pages, Instagram, Threads, Pinterest | The platform's own numbers for the post |
 | Bluesky | Likes, replies, reposts and quotes; Bluesky gives no reach |
+| YouTube | Views, likes and comments, shown as YouTube gives them beside its logo; they stay out of the reach, engagement rate, best times and comparisons that pool other platforms |
 | Blog articles | Search clicks, impressions, click rate and position from your Google Search Console, once you **Connect Google** |
 | Telegram, Discord, Slack | Nothing: these platforms give apps no numbers, so their posts read as unmeasured |
 

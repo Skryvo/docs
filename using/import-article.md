@@ -40,7 +40,7 @@ Then publish it like any article: see [Publishing](https://skryvo.ai/docs/using/
 
 ## An article from a live address
 
-An article brought in from a link or from **My site** already lives somewhere. It goes to a blog only as a draft, or as an update of that same post.
+An article brought in from a link or from **My site** already lives somewhere. A copy on Dev.to publishes and names that address as the original. Any other blog takes it only as a draft, or as an update of that same post, and scheduling it there says so.
 
 ## When something goes wrong
 
