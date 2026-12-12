@@ -35,7 +35,7 @@ Every tool an agent can call, with its inputs, an example and its cost.
 - [Accept a plan (`accept_plan`)](https://skryvo.ai/docs/tools/accept-plan/): Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
 - [Write ad copy (`write_ad`)](https://skryvo.ai/docs/tools/write-ad/): Writes ad copy in the brand's voice, shaped for each ad platform. No ad is run.
 - [Find content (`find_content`)](https://skryvo.ai/docs/tools/find-content/): What you already made, newest first, with the ids the other tools take.
-- [Add a brand (`add_brand`)](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website, using one voice training.
+- [Add a brand (`add_brand`)](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website. Inputs, an example and the cost of add_brand for agents and the API.
 - [Add a video (`add_video`)](https://skryvo.ai/docs/tools/add-video/): Opens an upload for your own video file. Skryvo never makes video. Inputs, an example and the cost of add_video for agents and the API.
 - [Finish a video (`finish_video`)](https://skryvo.ai/docs/tools/finish-video/): Reads an uploaded video and makes it ready to schedule. Inputs, an example and the cost of finish_video for agents and the API.
 - [List videos (`list_videos`)](https://skryvo.ai/docs/tools/list-videos/): Your own finished videos, uploaded here or in Skryvo. Inputs, an example and the cost of list_videos for agents and the API.

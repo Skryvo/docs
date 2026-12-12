@@ -2,7 +2,7 @@
 
 > Send a client a link to approve, ask for changes on, or comment on posts, with no account and no sign-in.
 
-A client can answer posts from a page with no sign-in. You choose the posts, make the link and send it yourself.
+A client can answer posts from a page with no sign-in. You choose the posts, make the link and send it yourself. Client links are included with Pro and Enterprise; your client needs no plan.
 
 ## Share posts with a client
 

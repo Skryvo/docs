@@ -15,7 +15,7 @@ Prices are in US dollars. Every plan has every channel, the AI agent tools and t
 - A researched blog article uses 2 generations. A batch of social posts for several platforms uses one.
 - Article plans are free: a month holds as many as the plan has generations, and a failed plan is given back.
 - On X, a post with a link counts as 10 posts, because X charges Skryvo far more for it. At the limit, X posts stop with a message and the other channels keep posting.
-- The humanizer: 25 a month on Hobby, unlimited on Pro and unlimited on Enterprise.
+- The humanizer: 25 a month on Hobby, unlimited on Pro and unlimited on Enterprise. Every plan also has an hourly limit: 20 an hour on Pro, 60 on Enterprise.
 - Teams come with Pro and Enterprise: invite as many people as you need, with no seats to buy. Usage stays on the owner's plan. See [Teams](https://skryvo.ai/docs/using/teams/).
 - Paying yearly costs about ten months of the monthly price.
 

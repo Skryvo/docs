@@ -18,7 +18,7 @@ A connected agent can use the 35 [agent tools](https://skryvo.ai/docs/tools/) an
 - [`change_post`](https://skryvo.ai/docs/tools/change-post/): Moves a scheduled post that has not gone out, changes its words, or both.
 - [`review_post`](https://skryvo.ai/docs/tools/review-post/): Records your decision on a team post waiting for approval.
 - [`accept_plan`](https://skryvo.ai/docs/tools/accept-plan/): Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
-- [`add_brand`](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website, using one voice training.
+- [`add_brand`](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website.
 - [`add_video`](https://skryvo.ai/docs/tools/add-video/): Opens an upload for your own video file. Skryvo never makes video.
 - [`finish_video`](https://skryvo.ai/docs/tools/finish-video/): Reads an uploaded video and makes it ready to schedule.
 

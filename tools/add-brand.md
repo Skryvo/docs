@@ -1,13 +1,13 @@
 # Add a brand
 
-> Adds a brand and reads its voice, kit and facts from its website, using one voice training.
+> Adds a brand and reads its voice, kit and facts from its website. Inputs, an example and the cost of add_brand for agents and the API.
 
 | | |
 |---|---|
 | MCP tool | `add_brand` |
 | REST route | `POST /api/v1/agent/brands` |
 | Changes anything | Yes. An agent asks the person before it calls it. |
-| Cost | One of the month's voice trainings. The plan sets how many brands an account holds. |
+| Cost | No monthly allowance. The plan sets how many brands an account holds. |
 
 ## What it does
 
@@ -55,7 +55,7 @@ The reply, HTTP 202:
 
 ## What it costs
 
-One of the month's voice trainings. The plan sets how many brands an account holds. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+No monthly allowance. The plan sets how many brands an account holds. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
 
 ---
 
