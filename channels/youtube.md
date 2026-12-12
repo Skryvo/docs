@@ -2,7 +2,7 @@
 
 > What Skryvo posts to YouTube, its limits, how to connect it, and why a post can fail.
 
-Upload your own videos and Shorts to your YouTube channel at the time you pick, with a title, description, privacy setting and your cover as the thumbnail.
+Use the YouTube scheduler to upload your own videos and Shorts to your channel at the time you pick, with a title, description, privacy setting and your cover as the thumbnail.
 
 ## What it can post
 

@@ -2,7 +2,7 @@
 
 > What Skryvo posts to Instagram, its limits, how to connect it, and why a post can fail.
 
-Sign in with Instagram and schedule image posts, carousels, Reels from your own videos and Stories, with captions written in your brand's voice.
+Sign in with Instagram and use the scheduler for image posts, carousels, Reels from your own videos and Stories, with captions written in your brand's voice.
 
 ## What it can post
 

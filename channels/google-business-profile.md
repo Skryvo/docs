@@ -2,7 +2,7 @@
 
 > What Skryvo posts to Google Business Profile, its limits, how to connect it, and why a post can fail.
 
-Post updates to the Business Profiles you manage at the time you pick, each with a photo and a button, in your brand's voice.
+A scheduler for the Business Profiles you manage: post updates at the time you pick, each with a photo and a button, in your brand's voice.
 
 ## What it can post
 
