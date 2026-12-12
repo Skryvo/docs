@@ -22,7 +22,9 @@ With **Post it for me** off, or on a channel with no connected account, Skryvo e
 
 ## After it posts
 
-Up to five comments can go out at their own times after a post. On X, Bluesky, Mastodon and Threads they form a thread; on Instagram, Facebook and LinkedIn each answers the post. On X, Bluesky and LinkedIn, a comment or a repost can come from another of your accounts on the same network. These run only where the platform's permissions allow; where a platform has yet to approve them, the app says so.
+Up to five comments can go out at their own times after a post, the first as soon as it is live and the last within a day. On X, Bluesky, Mastodon and Threads they form a thread; on Instagram, Facebook and LinkedIn each answers the post. A comment can carry one picture on X, Bluesky, Mastodon, Threads and Facebook; Instagram and LinkedIn comments are text only. On X, Bluesky and LinkedIn, a comment or a repost can come from another of your accounts on the same network. With **Follow up winners** on (**Automations › After posting**), a post that reaches twice its account's usual engagement within a day gets a follow-up comment Skryvo writes, which waits for your approval. These run only where the platform's permissions allow; where a platform has yet to approve them, the app says so.
+
+Comments on Instagram, Facebook and Threads need a Meta permission that Skryvo asks for when you connect. An account connected before 11 December 2026 shows **Reconnect <account> to allow comments** where you add comments, and **Reconnect for comments** on its card, until you sign in again once from **Settings › Connected Accounts**. A comment that could not post says why under **Automations › After posting**, such as a sign-in that ended or a post that was deleted.
 
 ## Articles
 

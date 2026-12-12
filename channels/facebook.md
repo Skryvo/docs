@@ -11,6 +11,7 @@ Sign in with Facebook, pick the Pages you manage, and schedule posts with images
 - Your videos and Reels
 - Stories
 - Link posts
+- Comments
 
 ## Limits
 
@@ -25,6 +26,7 @@ These are the limits Skryvo writes and checks to.
 - **What it posts.** Page posts with images or your video, Reels, Stories and link posts.
 - **Pages, not profiles.** Meta lets apps publish to Pages only; a personal profile is posted to by hand.
 - **Reels from tall clips.** A tall video of 3 to 90 seconds goes out as a Reel; any other video is a Page video of up to 45 minutes.
+- **Comments at their own time.** Add a first comment straight after the post is live, and up to five comments in all, each at its own time within a day. A comment can carry one picture.
 
 ## Connect it
 
@@ -38,7 +40,7 @@ An account the sign-in reaches is connected at once. When it reaches several, su
 
 After a post goes out, Skryvo reads it back from Facebook Page before it counts as published, and keeps its link. A post that went out but could not be read back stays published and is marked as not verified, so you can check it there.
 
-A personal Facebook profile cannot be connected: Meta lets apps publish only to Pages.
+A personal Facebook profile cannot be connected: Meta lets apps publish only to Pages. Comments under a post need Meta's comment permission, which Skryvo asks for when you connect; an account connected before 11 December 2026 shows **Reconnect for comments** on its card until you sign in again once.
 
 ## Why a post can fail
 

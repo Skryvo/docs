@@ -11,6 +11,7 @@ Sign in with Instagram and schedule image posts, carousels, Reels from your own 
 - Reels and trial reels
 - Stories
 - Collaborators and people tags
+- Comments
 
 ## Limits
 
@@ -25,6 +26,7 @@ Source: [Instagram API docs](https://developers.facebook.com/docs/instagram-plat
 - **What it posts.** Image posts, carousels, Reels, trial reels, Stories, collaborators and people tags.
 - **Caption limits.** 2,200 characters, up to 5 hashtags and 20 @ tags per caption.
 - **Professional accounts.** Instagram lets apps publish only to business and creator accounts.
+- **Comments at their own time.** Add a first comment straight after the post is live, and up to five comments in all, each at its own time within a day. Instagram comments are text only.
 
 ## Connect it
 
@@ -37,6 +39,8 @@ An account the sign-in reaches is connected at once. When it reaches several, su
 ## The live check
 
 After a post goes out, Skryvo reads it back from Instagram before it counts as published, and keeps its link. A post that went out but could not be read back stays published and is marked as not verified, so you can check it there.
+
+Comments under a post need Meta's comment permission, which Skryvo asks for when you connect; an account connected before 11 December 2026 shows **Reconnect for comments** on its card until you sign in again once.
 
 ## Why a post can fail
 

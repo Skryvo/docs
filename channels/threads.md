@@ -10,6 +10,7 @@ Sign in with Threads and schedule posts with images or your video, written in yo
 - Images
 - Your videos
 - Who can reply
+- Comments
 
 ## Limits
 
@@ -24,6 +25,7 @@ Source: [Threads API docs](https://developers.facebook.com/docs/threads/posts).
 - **What it posts.** Posts with up to 20 images or your video up to 5 minutes.
 - **500 characters.** Each Threads post holds up to 500 characters and five links.
 - **Who can reply.** Choose for each post: everyone, accounts you follow, your followers or only the accounts you mention.
+- **Comments at their own time.** Add a first reply straight after the post is live, and up to five replies in all, each at its own time within a day. They read as a thread, and each can carry one picture.
 
 ## Connect it
 
@@ -36,6 +38,8 @@ An account the sign-in reaches is connected at once. When it reaches several, su
 ## The live check
 
 After a post goes out, Skryvo reads it back from Threads before it counts as published, and keeps its link. A post that went out but could not be read back stays published and is marked as not verified, so you can check it there.
+
+Replies under a post need Threads' reply permission, which Skryvo asks for when you connect; an account connected before 11 December 2026 shows **Reconnect for comments** on its card until you sign in again once.
 
 ## Why a post can fail
 

@@ -13,7 +13,6 @@ Everything here is true of Skryvo today. When one changes, this page and the [ch
 ## Waiting on a platform
 
 - **LinkedIn Page**: built, and waiting for the platform to approve Skryvo's app. Personal LinkedIn profiles post today.
-- **First comments and replies on Facebook, Instagram and Threads** wait on Meta's review of the comment permissions. Posting and results on all three work today.
 - **Tagging a LinkedIn company** by name needs LinkedIn's approval; until then the name goes out as plain text.
 
 ## Results Skryvo cannot read
