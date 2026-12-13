@@ -1,6 +1,6 @@
 # Your first post, from sign-up to live
 
-> Sign up, then schedule a post you already have, write one with AI or start from your brand, and watch it go live.
+> Sign up, say what your first post is about or bring one you have, and watch it go live.
 
 This is the shortest path from a new account to a post that is published and checked. Each step names the screen you will see.
 
@@ -10,13 +10,15 @@ Create an account at https://app.skryvo.ai/signup with your email, Google or Blu
 
 ## 2. Pick where to start
 
+The screen asks one question: **What do you want to post about?**
+
 | Choice | What happens next |
 |---|---|
+| **Write my post** | Say who you are and what you want to tell people, in a sentence or two, and press it. Skryvo writes the post and designs its picture straight away. Check it, then schedule it (step 7). |
 | **Schedule a post I already have** | The post writer opens with a post for you to write. Pick the channels, paste or type the post, and schedule it (step 7). Your own words use no generation. |
-| **Write a post with AI** | The post writer opens at its topic field. Give a topic, and Skryvo writes the post and designs its picture. Then schedule it (step 7). |
 | **Start from my brand** | Setup goes on to three steps: **Brand**, **Channels** and **Plan** (steps 3 to 5). |
 
-The first two choices end setup at once and start the 7-day trial on Hobby, for $0 and with no card. **Skip setup** ends setup the same way and opens your dashboard.
+The first two choices end setup at once and start the 7-day trial on Hobby, for $0 and with no card. **Skip setup** ends setup the same way and opens your dashboard, which asks the same question until you make something.
 
 ## 3. Let it read your brand
 

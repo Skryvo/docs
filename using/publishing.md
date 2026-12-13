@@ -28,7 +28,13 @@ The client signs in on each network's own page, and the account joins the brand 
 4. Skryvo reads the post back from the platform. A post counts as live only once it is read back. Slack's webhook returns no post to read, so Slack's own answer is the confirmation.
 5. The post shows **Posted** with its link, and results start an hour later. See [Results](https://skryvo.ai/docs/using/results/).
 
-With **Post it for me** off, or on a channel with no connected account, Skryvo emails you a reminder before it is due and you post it yourself; **I posted it** with the post's link connects its results.
+With **Post it for me** off, Skryvo emails you a reminder before it is due and you post it yourself; **I posted it** with the post's link connects its results.
+
+## Schedule before you connect
+
+You can schedule to a channel you haven't connected yet. The Schedule window shows **Not connected yet** beside it, with **Connect**. The post is saved first, so closing the sign-in page loses nothing, and the calendar marks it **Needs an account**. Connect that channel before the post's time and it goes out by itself. If it is still not connected when the reminder is due, the email says so and carries the text to paste in yourself.
+
+TikTok and YouTube ask one question about every post: who can see it, or whether the video is made for kids. Answer it on the post in the calendar after connecting.
 
 ## After it posts
 
