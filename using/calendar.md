@@ -16,6 +16,7 @@ The **Calendar** holds every post and article you schedule, for every brand and 
 - **Move** in a post's details picks a date, then a time.
 - **Hold it** pauses a post.
 - **Bring it back** repeats a post every 1 to 12 weeks, 1 to 12 times. Each repeat is rewritten, for one generation, so it never goes out word for word again; a take too close to the original is held.
+- **Search**, the magnifier beside **Today**, finds a post on any date, among your latest 500, by the words in it or its topic.
 - **Duplicate** makes a fresh copy at a date and time you pick. **Unschedule** removes the post from the calendar and keeps the post.
 
 Posts go out on the quarter hour: :00, :15, :30 or :45. A time between moves to the next one.
@@ -26,7 +27,7 @@ Each platform keeps up to four usual posting times. A new post takes the first o
 
 ## Plan a week or a month
 
-The AI plan writes a week or a month of topics for the brand, one generation, each row with its date, time, platform, topic and why. Nothing is added until you accept the rows you keep, as planned topics.
+The AI plan writes a week or a month of topics for the brand, one generation, each row with its date, time, platform, topic and why. Nothing is added until you accept the rows you keep, as planned topics. To see what a full week looks like first, read [five filled-in content calendars](https://skryvo.ai/blog/content-calendar-examples/).
 
 ## Share a preview
 

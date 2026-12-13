@@ -2,7 +2,7 @@
 
 > When a brand's posts need approval, editors' posts wait for a reviewer, an admin or the owner to approve them.
 
-Approvals let a team agree on a post before it goes out. They are part of [Teams](https://skryvo.ai/docs/using/teams/), on Pro and Enterprise.
+Approvals let a team agree on a post before it goes out. They are part of [Teams](https://skryvo.ai/docs/using/teams/), on every paid plan.
 
 ## Turn it on
 

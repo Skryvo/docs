@@ -10,6 +10,16 @@ Open **Settings › Connected Accounts** and choose a tile under **Add a channel
 
 Then pick which brands each account posts for, under the brand's **Channels**.
 
+## Ask a client to connect
+
+On Pro, Team and Agency, a client can connect their own accounts with no Skryvo account and without sending you a password.
+
+1. Choose **Ask a client to connect** on **Connected Accounts**. The owner and admins can.
+2. Pick the brand, the networks to ask for and how long the link lasts: 1, 3, 7 or 14 days (7 is picked).
+3. Choose **Create link** and send it to your client yourself.
+
+The client signs in on each network's own page, and the account joins the brand you picked. You hear in the app when it does. The dialog offers the networks whose connection is a sign-in; one that needs a key, a bot or a server address is connected by you. **End link** stops a link at once, and accounts already connected stay connected.
+
 ## How a post goes out
 
 1. You schedule it, with **Post it for me** on, to one account. Skryvo never falls back to another account.

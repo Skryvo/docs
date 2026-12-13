@@ -17,10 +17,10 @@ Your own article in the editor offers the same as **Make posts**.
 
 A job uses one generation for all its platforms, given back if the job fails.
 
-| | Hobby | Pro | Enterprise |
-|---|---|---|---|
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
 | Platforms per job | 3 | 5 | 6 |
-| Jobs a month | 25 | Unlimited | Unlimited |
+| Jobs a month | 25 | Unlimited | Unlimited | Unlimited |
 
 ## Without asking each time
 

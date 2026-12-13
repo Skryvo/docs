@@ -24,7 +24,7 @@ Everything here is true of Skryvo today. When one changes, this page and the [ch
 
 ## Limits a post can meet
 
-- **X** posts are a monthly allowance (Hobby 30, Pro 100, Enterprise 1500), and a post with a link counts as 10. At the limit, X posts stop with a message and other channels keep posting.
+- **X** posts are a monthly allowance (Hobby 60, Pro 150, Team 300, Agency 600), and a post with a link counts as 10. At the limit, X posts stop with a message and other channels keep posting.
 - An agent's [`write_post`](https://skryvo.ai/docs/tools/write-post/) writes for up to 4 platforms at a time, from a topic of up to 200 characters.
 - **Pinterest** needs a board for every pin. **TikTok** needs the audience you choose for each post; a post without one is held.
 - An **Instagram** story is one picture or clip, with no caption.

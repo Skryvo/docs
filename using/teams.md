@@ -2,7 +2,7 @@
 
 > Invite people to work in your account with a role and chosen brands, with no seats to buy.
 
-A team works in its owner's account: the same brands, channels, calendar and library. Pro and Enterprise invite as many people as they like, with no seats to buy; everything the team makes uses the owner's plan.
+A team works in its owner's account: the same brands, channels, calendar and library. Hobby holds 2 people and Pro 4, the owner included and open invites counted; Team and Agency hold any number, with no seats to buy; everything the team makes uses the owner's plan.
 
 ## Invite someone
 
@@ -29,7 +29,7 @@ A person can belong to several workspaces. The workspace switcher in the sidebar
 
 ## When the plan lapses
 
-If the owner's plan is no longer Pro or Enterprise, the workspace turns read-only for members: they still read everything, and every change is refused until the owner renews. Nothing is deleted.
+If the owner's plan ends, the workspace turns read-only for members: they still read everything, and every change is refused until the owner renews. Nothing is deleted. After a move to a smaller plan, the people who joined first keep working, and the rest can read until there is room.
 
 ## Leaving
 

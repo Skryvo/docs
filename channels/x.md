@@ -47,7 +47,7 @@ A post that does not go out is marked failed on the calendar with X's reason, an
 
 | What the post says | Why | What to do |
 |---|---|---|
-| You've used your plan's X posts this month | X posts are a monthly allowance (Hobby 30, Pro 100, Enterprise 1,500), and a post with a link counts as 10 because X charges that much more for it. | Your other channels keep posting. X opens again with next month's allowance, or on a larger plan. |
+| You've used your plan's X posts this month | X posts are a monthly allowance (Hobby 60, Pro 150, Team 300, Agency 600), and a post with a link counts as 10 because X charges that much more for it. | Your other channels keep posting. X opens again with next month's allowance, or on a larger plan. |
 | The video may already be on X. Check it there | X's answer to the last step of a video upload was lost, and Skryvo never asks twice. | Look on X; post it again only if it is not there. |
 | X needs reconnecting | The access you gave Skryvo ended or was revoked on X. | Settings › Connected Accounts › **Reconnect**. Skryvo renews access before it lapses and, when X refuses it, renews once and sends again before the post stops. |
 | One of the post's images could not be read | A picture's link no longer answers. | Replace the picture in the post. |

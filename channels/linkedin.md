@@ -24,7 +24,7 @@ Source: [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a528176).
 ## Good to know
 
 - **Your profile today, Pages after review.** Personal profiles post today. Company Page posting is built and waits for LinkedIn to approve our app for Pages.
-- **LinkedIn scheduling for agencies and several brands.** Pro holds 10 brands and Enterprise 25, each with its own brand voice, so an agency can write and schedule LinkedIn posts for several clients from one account. LinkedIn company Pages are not available yet, so each post goes to a personal profile you connect.
+- **LinkedIn scheduling for agencies and several brands.** Pro holds 5 brands, Team 10 and Agency 25, each with its own brand voice, so an agency can write and schedule LinkedIn posts for several clients from one account. LinkedIn company Pages are not available yet, so each post goes to a personal profile you connect.
 - **Official API only.** Skryvo posts through LinkedIn's API with the access you approve. It never drives your browser, which LinkedIn's terms forbid.
 - **3,000 characters, 20 images or a video.** Each post is written to LinkedIn's 3,000-character limit, with up to 20 images, those images as one swipeable document, or your own video of up to 30 minutes.
 - **Comments at their own time.** Add up to five comments under a post, each going out when you choose, from your profile or another LinkedIn account you connect.

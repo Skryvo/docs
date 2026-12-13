@@ -11,15 +11,16 @@
 3. Each answer is read for whether it names your brand, which companies it names instead, and any statement that contradicts a fact in your Brand Book, quoted.
 4. The panel shows how many answers named you, the names offered instead, the sources read where you were left out, and one fix to do first.
 
-A fix is planned, not written: it adds a calendar item for tomorrow, a post that states the fact or an answer page for the question, which you write through the usual writer and its claim check.
+A fix is planned, not written: it adds a calendar item for tomorrow, a post that states the fact or an answer page for the question, which you write through the usual writer and its claim check. New to this? [AEO vs GEO vs SEO](https://skryvo.ai/blog/aeo-vs-geo/) explains what the work is called and what helps.
 
 ## Plans
 
 | Plan | Questions | How often |
 |---|---|---|
 | Hobby | 10 | Every 30 days |
-| Pro | 30 | Every 7 days |
-| Enterprise | 100 | Every 7 days |
+| Pro | 20 | Every 7 days |
+| Team | 30 | Every 7 days |
+| Agency | 60 | Every 7 days |
 
 Questions are counted across all the account's brands, so more brands do not multiply the questions. The check is part of the plan, with no price of its own.
 

@@ -30,8 +30,8 @@ A variation is ready when it breaks no limit and no platform rule. Fixes are fre
 
 ## Saved briefs
 
-| Hobby | Pro | Enterprise |
-|---|---|---|
+| Hobby | Pro | Team | Agency |
+|---|---|---|---|
 | 3 | Unlimited | Unlimited |
 
 ## When something goes wrong

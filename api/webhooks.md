@@ -121,7 +121,7 @@ curl -X POST https://api.skryvo.ai/api/v1/agent/webhooks \
   -d '{"url": "https://example.com/skryvo", "events": ["post.published", "post.failed"]}'
 ```
 
-An endpoint's `url` must be HTTPS on a public address, and `events` one or more of the five. A workspace keeps endpoints up to its plan's limit: 3 on Hobby, 10 on Pro and 25 on Enterprise. Each delivery keeps the event's body for 30 days, so the deliveries route can show it.
+An endpoint's `url` must be HTTPS on a public address, and `events` one or more of the five. A workspace keeps endpoints up to its plan's limit: 3 on Hobby, 10 on Pro, 25 on Team and 50 on Agency. Each delivery keeps the event's body for 30 days, so the deliveries route can show it.
 
 ---
 

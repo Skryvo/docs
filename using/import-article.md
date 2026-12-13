@@ -20,9 +20,9 @@ Tick **This is mine to publish** to open it.
 
 ## Monthly limit
 
-| | Hobby | Pro | Enterprise |
-|---|---|---|---|
-| Articles brought in a month | 50 | 200 | 500 |
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Articles brought in a month | 50 | 100 | 200 | 500 |
 
 One counts per article you save, given back if the save fails.
 

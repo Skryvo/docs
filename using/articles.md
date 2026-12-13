@@ -13,10 +13,10 @@ The **Blog** page writes a researched article in the brand's voice: it reads wha
 
 A plan is free: it uses one of the month's article plans, and a failed plan is given back. Writing the article uses 2 generations, plus image credits for its pictures. A failed article is not charged.
 
-| | Hobby | Pro | Enterprise |
-|---|---|---|---|
-| Generations a month | 150 | 500 | 5,000 |
-| Researched articles that covers | 75 | 250 | 2,500 |
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Generations a month | 150 | 300 | 500 | 1,500 |
+| Researched articles that covers | 75 | 150 | 250 | 750 |
 
 ## How the research works
 

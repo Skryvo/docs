@@ -15,9 +15,9 @@ Pictures stay editable: open any of them in the [Studio](https://skryvo.ai/docs/
 
 ## Image credits
 
-| | Hobby | Pro | Enterprise |
-|---|---|---|---|
-| Image credits a month | 75 | 300 | 3,000 |
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Image credits a month | 75 | 150 | 300 | 800 |
 
 A picture's price in credits follows the model and the size, and shows before you make it. A picture that fails is given back. A top-up adds 100 credits for $8, and top-up credits roll over. On paid plans, spare allowance moves between generations and image credits in Plan & billing: 2 generations make 1 image credit, up to 10 moves a month.
 

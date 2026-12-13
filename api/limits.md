@@ -30,14 +30,14 @@ Wait the seconds in `Retry-After` before the next call.
 
 The API spends the same allowance as the app. Prices and the trial are on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/); [`balance`](https://skryvo.ai/docs/tools/balance/) says what is left.
 
-| | Hobby | Pro | Enterprise |
-|---|---|---|---|
-| Generations | 150 | 500 | 5,000 |
-| Image credits | 75 | 300 | 3,000 |
-| Brands | 2 | 10 | 25 |
-| Scheduled posts waiting at once | 20 | 100 | Unlimited |
-| X posts | 30 | 100 | 1,500 |
-| Article imports | 50 | 200 | 500 |
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Generations | 150 | 300 | 500 | 1,500 |
+| Image credits | 75 | 150 | 300 | 800 |
+| Brands | 2 | 5 | 10 | 25 |
+| Scheduled posts | unlimited | unlimited | unlimited | unlimited |
+| X posts | 60 | 150 | 300 | 600 |
+| Article imports | 50 | 100 | 200 | 500 |
 
 A post batch from `write_post` uses one generation; a researched article uses 2. On X, a post with a link counts as 10.
 

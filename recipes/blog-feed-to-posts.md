@@ -10,7 +10,7 @@ Each new article brought into Skryvo as your own, then one post per platform wri
 
 ## What it costs
 
-Bringing an article in uses no generation and no AI: it counts against the month's article imports (50 on Hobby, 200 on Pro, 500 on Enterprise). The posts use 1 generation per article, whatever the number of platforms; how many platforms one call covers follows the plan.
+Bringing an article in uses no generation and no AI: it counts against the month's article imports (50 on Hobby, 100 on Pro, 200 on Team, 500 on Agency). The posts use 1 generation per article, whatever the number of platforms; how many platforms one call covers follows the plan.
 
 ## Steps
 
