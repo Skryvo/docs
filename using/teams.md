@@ -12,6 +12,16 @@ A team works in its owner's account: the same brands, channels, calendar and lib
 
 Resending makes a new link and stops the old one; an invite can be withdrawn.
 
+## Give a freelancer one brand
+
+Each brand has its own voice, look, connected accounts and calendar, so you can share one and keep the rest private. This works on every plan.
+
+1. Give each connected account to its brand, under the brand's **Channels**. An account with no brand is shared with the whole team.
+2. Invite the person as an editor and pick only the brands they work on.
+3. To check their work first, turn on **Posts need approval** on the brand: an editor's posts then wait for a yes.
+
+They see those brands, with their accounts, posts and drafts. Your other brands don't show, and a request for one is refused by the server, from the app or from their AI agent. Change their brands in **Settings › Team** at any time. When you remove them, access ends at once and their work stays with you.
+
 ## Roles
 
 | Role | Can |
