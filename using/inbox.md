@@ -1,8 +1,8 @@
 # The inbox
 
-> Comments, mentions and reviews for every brand in one queue, sorted so what needs a person comes first, each reply drafted in the brand's voice.
+> Comments, mentions, reviews and posts listening found, for every brand in one queue: what needs a person first, each reply drafted in the brand's voice.
 
-**Inbox** in the sidebar gathers what people write to a brand's connected accounts, sorts it so what needs a person comes first, and drafts each reply in the brand's voice. A reply goes out when a person approves it. The inbox is on every plan; the owner, admins, editors and reviewers all see it.
+**Inbox** in the sidebar gathers what people write to a brand's connected accounts, and the public posts listening finds about the brand, sorts it so what needs a person comes first, and drafts each reply in the brand's voice. A reply goes out when a person approves it. The inbox is on every plan; the owner, admins, editors and reviewers all see it.
 
 ## Where it reads
 
@@ -16,9 +16,34 @@ Each connected account is read about every 15 minutes. A first read looks back 7
 | YouTube | Comments on the channel's videos | Waits for Google's review of the permission to comment; until then each item links to YouTube |
 | Instagram, Facebook Pages | Comments | Waits for Meta's review of the comment permissions |
 
-Not read: X, LinkedIn, Threads, TikTok, Reddit and Medium, and direct messages on Instagram, Facebook and Bluesky. Each waits on its platform's API or review. Skryvo does not track what is said about a brand anywhere else.
+Not read: X, LinkedIn, Threads, TikTok, Reddit and Medium, and direct messages on Instagram, Facebook and Bluesky. Each waits on its platform's API or review.
 
 Above the queue, an account that needs reconnecting, or whose access ends within 7 days, is named with **Reconnect**, and each account shows when it was last read.
+
+## Listening
+
+Listening finds public posts that were not written to the brand's accounts but say its watch terms. Admins and the owner set them in **Inbox setup › Listening**:
+
+- **Watch terms**: the brand's name, a product, a rival, or what a buyer writes, such as "looking for a bakery in Leeds". A post matches when it has every word of the term, in any order, whatever the case or accents; up to 3 other names per term count too.
+- **Skip posts that say**: words that leave a post out, such as "crumb cake" for a bakery called Crumb.
+
+Skryvo searches from the brand's own account on each network, so a network is searched only where the brand has an account:
+
+| Network | What is searched |
+|---|---|
+| Bluesky | Public posts |
+| Mastodon | Posts the brand's own server knows. Every word needs the search permission, which an account connected before 16 December 2026 gets by reconnecting once; until then, one-word terms are read as hashtags. |
+| YouTube | Titles and descriptions of new videos, one search for every term. YouTube allows Skryvo a fixed number of searches a day for everyone, so on a busy day YouTube waits for the next day. |
+
+Posts written by or to the brand's accounts are left to the inbox's own reading, and a post found twice is one item. Each found post is sorted like any message, then judged on how likely it is about the brand, from the posts the team marked not relevant; below 60%, or spam, it leaves the queue and stays under **All**. **Not relevant** on a post teaches that judgement, and a person marked twice is muted; **Relevant after all** takes it back. Skryvo writes a first draft by itself only for someone looking to buy. A reply joins their public post and goes out only after a person approves it: never from a rule, the thanks switch or an assistant, even on a brand that lets its assistant publish.
+
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Watch terms for each brand | 3 | 5 | 10 | 10 |
+| Searches a day on Bluesky and Mastodon | 4 | 8 | 24 | 24 |
+| Searches a day on YouTube | 1 | 2 | 3 | 4 |
+
+Listening does not search X, Reddit, Instagram, Facebook, TikTok, LinkedIn, Threads, news sites or blogs, and gives no sentiment reports or share of voice.
 
 ## How a message is sorted
 
@@ -53,7 +78,7 @@ Read the draft, change it if you want, then press **Approve and send**: it goes 
 - Give a message to someone, add tags and leave **Team notes** only your team sees.
 - A marker shows when someone else is looking at or replying to the same message.
 - Comments under one post are grouped under its title, with **Show more under this post** for the rest of the thread.
-- **Filter** by brand, channel, kind, status, category, tone or who has it, and save the filters as a view.
+- **Filter** by brand, channel, kind, status, category, who has it, or whether it was written to your accounts or found by listening, and save the filters as a view.
 - **Select** marks many messages done or ignored at once. On a computer, keyboard shortcuts move through the list, write, approve and send.
 - Hide a comment from public view on Instagram and Facebook, where the platform allows it.
 
@@ -64,6 +89,7 @@ Admins and the owner open **Inbox setup** from the gear:
 - **Reply times** per brand.
 - **Rules**: when a new message matches a kind, category, channel, tone or words it contains, tag it, give it to someone, hide it where the platform allows, or draft a saved reply. A rule never sends anything, and never hides a money, legal or complaint thread.
 - **Saved replies** with fields that fill in the person's name and the brand.
+- **Listening**: watch terms, words to skip, and each network's state and last search.
 - **Thanks**: off by default. Switched on, when someone simply says thanks or praises the brand, Skryvo sends one saved reply on its own. Never for a question, a buying question, money, a legal matter, a complaint or a low rating. Each reply sent this way shows under **Done**.
 
 ## Alerts and the morning email
@@ -86,7 +112,7 @@ There are no push notifications.
 
 ## From an agent
 
-[`waiting_for_me`](https://skryvo.ai/docs/tools/waiting-for-me/) lists the replies waiting for the person's yes and the messages no one has answered, and with an `item_id` reads one thread. [`change`](https://skryvo.ai/docs/tools/change/) writes or changes a reply and sends nothing, and [`approve`](https://skryvo.ai/docs/tools/approve/) sends it where the person let their assistant publish for that brand; otherwise Skryvo emails them a one-tap link. Threads that need a person are refused and wait in Skryvo.
+[`waiting_for_me`](https://skryvo.ai/docs/tools/waiting-for-me/) lists the replies waiting for the person's yes and the messages no one has answered, and with an `item_id` reads one thread. [`change`](https://skryvo.ai/docs/tools/change/) writes or changes a reply and sends nothing, and [`approve`](https://skryvo.ai/docs/tools/approve/) sends it where the person let their assistant publish for that brand; otherwise Skryvo emails them a one-tap link. Threads that need a person are refused and wait in Skryvo. A post found by listening carries `found_by`, the watch term that found it, and its reply always waits for the person's own yes.
 
 ---
 

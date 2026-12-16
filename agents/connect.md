@@ -39,7 +39,7 @@ Which one to pick, compared: [Which AI assistant should I use with Skryvo?](http
 
 | Assistant | How it reaches Skryvo | State |
 |---|---|---|
-| Claude Duet | Uses the Skryvo connector on the person's Claude account; nothing to add in Duet | Same connector as Claude. Duet may not ask first on tasks the person scheduled. [Answer](https://skryvo.ai/answers/can-claude-duet-post-to-social-media/) |
+| Claude Duet | Uses the Skryvo connector on the person's Claude account; nothing to add in Duet | Same connector as Claude. Duet may not ask first on tasks the person scheduled; Skryvo still holds each post for their yes. [Answer](https://skryvo.ai/answers/can-claude-duet-post-to-social-media/) |
 | Claude Cowork scheduled tasks | The same connector, in a task that runs in the cloud | Same connector as Claude |
 | OpenAI dots and ChatGPT scheduled tasks | The Skryvo plugin added in ChatGPT | Same plugin as ChatGPT |
 | ChatGPT Skydive | No plugins: it operates the Mac's screen, so it works in the Skryvo dashboard at app.skryvo.ai | Not checked screen by screen yet. [Answer](https://skryvo.ai/answers/can-chatgpt-skydive-post-to-social-media/) |
