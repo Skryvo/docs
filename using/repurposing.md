@@ -33,7 +33,7 @@ A job uses one generation for all its platforms, given back if the job fails.
 
 ## From an agent
 
-[`repurpose_article`](https://skryvo.ai/docs/tools/repurpose-article/) turns a finished article into one post per platform for [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/).
+[`create_post`](https://skryvo.ai/docs/tools/create-post/) with `from_article` turns a finished article into one post per platform for [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/).
 
 ---
 

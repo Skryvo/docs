@@ -25,12 +25,12 @@ Live today: LinkedIn, X, Facebook Page, Instagram, Threads, Bluesky, Mastodon, P
 ## Three ways to use it
 
 1. **The app** at https://app.skryvo.ai, in 20 languages.
-2. **An AI agent.** Connect Claude, ChatGPT, Cursor, VS Code or any MCP client to `https://api.skryvo.ai/mcp`. The agent gets 35 tools and shows you each post before it schedules it. See [Connect an agent](https://skryvo.ai/docs/agents/connect/).
-3. **The REST API** at `https://api.skryvo.ai/api/v1/agent`, one route per tool, with an API key. See the [API overview](https://skryvo.ai/docs/api/overview/).
+2. **An AI agent.** Connect Claude, ChatGPT, Cursor, VS Code or any MCP client to `https://api.skryvo.ai/mcp`. The agent gets 26 tools, and every post it places waits for your yes before it goes out. See [Connect an agent](https://skryvo.ai/docs/agents/connect/).
+3. **The REST API** at `https://api.skryvo.ai/api/v1/agent`, with a route for every tool, with an API key. See the [API overview](https://skryvo.ai/docs/api/overview/).
 
 ## What it does not do
 
-Skryvo makes no AI video: a post can carry a video you upload, and Skryvo writes the caption, title and timing around it. It has no shared inbox and no social listening. The full list is on [Known limits](https://skryvo.ai/docs/trust/known-limits/).
+Skryvo makes no AI video: a post can carry a video you upload, and Skryvo writes the caption, title and timing around it. Its [inbox](https://skryvo.ai/docs/using/inbox/) reads some networks, not all, and it has no social listening. The full list is on [Known limits](https://skryvo.ai/docs/trust/known-limits/).
 
 ## Next
 

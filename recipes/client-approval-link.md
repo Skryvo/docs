@@ -33,7 +33,7 @@ It ends when it expires, when its maker ends it or leaves the workspace, or when
 
 ## With an agent
 
-There is no tool that makes a client link; it is made in the app. In a team, an agent can decide a post waiting for approval with [`review_post`](https://skryvo.ai/docs/tools/review-post/), as its person's own decision.
+There is no tool that makes a client link; it is made in the app. In a team, an agent gives its person's yes with [`approve`](https://skryvo.ai/docs/tools/approve/), which counts only where that person let their assistant publish for the brand; otherwise they approve it on Skryvo's card in the chat, or with the one-tap link Skryvo emails them. [`change`](https://skryvo.ai/docs/tools/change/) with a `note` sends a post back.
 
 ---
 

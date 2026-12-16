@@ -41,7 +41,7 @@ Pictures of people show clear adults only. A brand whose offer is about children
 
 ## From an agent
 
-[`design_picture`](https://skryvo.ai/docs/tools/design-picture/) designs a picture in the kept look with a copy at each platform's size. [`brand_design`](https://skryvo.ai/docs/tools/brand-design/) lists the brand's own photos by id.
+[`picture`](https://skryvo.ai/docs/tools/picture/) designs a picture in the kept look with a copy at each platform's size. [`brand`](https://skryvo.ai/docs/tools/brand/) lists the brand's own photos by id, and [`add_media`](https://skryvo.ai/docs/tools/add-media/) adds a photo the person gives their assistant to the library, for [`create_post`](https://skryvo.ai/docs/tools/create-post/) to build posts around.
 
 ---
 

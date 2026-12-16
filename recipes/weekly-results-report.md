@@ -12,8 +12,8 @@ Nothing: reading results is free.
 
 ## Steps
 
-1. [`post_results`](https://skryvo.ai/docs/tools/post-results/) with `days: 7` (or 30 or 90), and a `brand_id` for one brand.
-2. [`find_content`](https://skryvo.ai/docs/tools/find-content/) with `kind: "article"` lists the articles; [`article_results`](https://skryvo.ai/docs/tools/article-results/) gives each one's links, reach and clicks, and its Google search numbers when Search Console is connected.
+1. [`results`](https://skryvo.ai/docs/tools/results/) with `days: 7` (or 30 or 90), and a `brand` for one brand.
+2. [`find`](https://skryvo.ai/docs/tools/find/) with `kind: "article"` lists the articles; [`results`](https://skryvo.ai/docs/tools/results/) with an article's id as `article` gives its links, reach and clicks, and its Google search numbers when Search Console is connected.
 3. Post the summary to your team's channel or inbox from the script. Running it on a schedule: [cron and CI](https://skryvo.ai/docs/automate/cron/).
 
 ```bash

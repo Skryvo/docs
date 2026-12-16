@@ -4,25 +4,27 @@
 
 ## Only these tools
 
-A connected agent can use the 35 [agent tools](https://skryvo.ai/docs/tools/) and nothing else. It cannot change the person's plan, password, connected accounts or billing, and it sees only the signed-in account: asking for another person's posts is refused.
+A connected agent can use the 26 [agent tools](https://skryvo.ai/docs/tools/) and nothing else. It cannot change the person's plan, password, connected accounts or billing, and it sees only the signed-in account: asking for another person's posts is refused.
 
 ## Tools that change something
 
-11 tools change the calendar, a brand or its videos. The server's instructions tell an agent to show a draft and get the person's go-ahead before `schedule_post`, and the descriptions of `publish_article`, `change_post`, `change_look`, `keep_defaults` and `add_brand` ask for the same:
+11 tools change the calendar, a brand, its photos and videos, or what goes out. None of them publishes on its own: every post, article and inbox reply an agent places waits for a person's yes held by Skryvo, unless the person let their assistant publish for that brand. `brand_look` with `keep`, `keep_defaults` and `add_brand` ask the person first:
 
-- [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/): Puts a post on your calendar for each chosen account, with its picture. Skryvo publishes it on the quarter hour and checks it went live.
-- [`cancel_post`](https://skryvo.ai/docs/tools/cancel-post/): Removes a scheduled post before it goes out.
-- [`change_look`](https://skryvo.ai/docs/tools/change-look/): Designs your look again bolder, calmer, closer to your site or with another photo, or keeps the one on show.
-- [`publish_article`](https://skryvo.ai/docs/tools/publish-article/): Schedules a finished article to a connected blog, or sends it there as a draft.
+- [`create_post`](https://skryvo.ai/docs/tools/create-post/): Writes a post for each platform in your brand's voice, with a picture in your look or your own photo. Named channels put it on your calendar to wait for your yes.
+- [`approve`](https://skryvo.ai/docs/tools/approve/): Your yes for one post or reply. Unless you let your assistant publish for that brand, you give it yourself: on the card in your chat, to your assistant's question, with the link Skryvo emails you, or in Skryvo.
+- [`change`](https://skryvo.ai/docs/tools/change/): Moves a post, changes its words or sends it back with a note; writes or changes a reply. Nothing is sent.
+- [`cancel`](https://skryvo.ai/docs/tools/cancel/): Takes a scheduled post off your calendar before it goes out.
+- [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/): Full control over one post on several channels. It waits on your calendar for your yes, then Skryvo publishes it and checks it went live.
+- [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/): Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
+- [`publish_article`](https://skryvo.ai/docs/tools/publish-article/): Schedules a finished article to a connected blog, where it waits for your yes, or sends it there as a draft.
+- [`brand_look`](https://skryvo.ai/docs/tools/brand-look/): Designs your look again bolder, calmer, closer to your site or with another photo, or keeps the one on show.
 - [`keep_defaults`](https://skryvo.ai/docs/tools/keep-defaults/): Keeps your choices as the brand's defaults, after you say yes.
-- [`change_post`](https://skryvo.ai/docs/tools/change-post/): Moves a scheduled post that has not gone out, changes its words, or both.
-- [`review_post`](https://skryvo.ai/docs/tools/review-post/): Records your decision on a team post waiting for approval.
-- [`accept_plan`](https://skryvo.ai/docs/tools/accept-plan/): Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
 - [`add_brand`](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website.
-- [`add_video`](https://skryvo.ai/docs/tools/add-video/): Opens an upload for your own video file. Skryvo never makes video.
-- [`finish_video`](https://skryvo.ai/docs/tools/finish-video/): Reads an uploaded video and makes it ready to schedule.
+- [`add_media`](https://skryvo.ai/docs/tools/add-media/): Keeps your own photo in your brand's photo library, ready for a post, or uploads your own video and makes it ready to post. Skryvo never makes video.
 
-The rest read, or return a draft for the person to see. Writing tools publish nothing: a post goes out only through `schedule_post` and an article only through `publish_article`.
+The rest read, or return a draft for the person to see. A post goes on the calendar only through `create_post` with `channels` or `schedule_post`, an article through `publish_article`, and an inbox reply leaves only after its yes; threads about money, a legal matter or a complaint the person answers in Skryvo.
+
+How the approval is held, the one-tap link and the per-brand switch: [Nothing goes out without a yes](https://skryvo.ai/docs/agents/overview/#nothing-goes-out-without-a-yes).
 
 ## The person's rules still apply
 
@@ -40,7 +42,7 @@ Only the tool calls the agent makes, never the rest of the conversation with it.
 
 ## Stop an agent
 
-In Skryvo, **Settings › API & agents** lists every connected app and every key. Disconnecting an app or revoking a key stops it at once. Any post an agent scheduled stays on the calendar, where it can be moved, changed or cancelled before it goes out.
+In Skryvo, **Settings › API & agents** lists every connected app and every key. Disconnecting an app or revoking a key stops it at once. Turning off **My assistant may publish without asking** on a brand makes every new post wait for a yes again. Any post an agent scheduled stays on the calendar, where it can be moved, changed or cancelled before it goes out.
 
 ---
 

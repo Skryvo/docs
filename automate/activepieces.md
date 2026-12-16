@@ -32,11 +32,11 @@ Each channel's `id` goes in `channel_ids`, and its `can` says what it takes.
 
 ## Keep a person in the loop
 
-`write_post` returns drafts and schedules nothing, so the workflow decides when a person sees them. Three ways that work today:
+Skryvo keeps the person in the loop itself. A post a workflow schedules through the API waits on the calendar for a person's yes on its exact words, pictures, accounts and time: Skryvo emails the person whose key it is a one-tap link, or they approve it in the app. Only on a brand where they turned on **My assistant may publish without asking** does it go out at its time without that. [How the yes is held](https://skryvo.ai/docs/agents/overview/#nothing-goes-out-without-a-yes).
 
-- **Send the drafts for a yes.** Email or message the drafts to the person, and schedule only the ones they approve.
-- **Let the team's approval hold them.** A key made by an editor on a brand that needs approval puts each scheduled post in the reviewer's queue: `schedule_post` answers with `awaiting_approval: true`, and nothing goes out until a reviewer approves it in Skryvo. [Approvals](https://skryvo.ai/docs/using/approvals/).
-- **Plan topics instead of posts.** [`plan_calendar`](https://skryvo.ai/docs/tools/plan-calendar/) and [`accept_plan`](https://skryvo.ai/docs/tools/accept-plan/) add planned topics: Skryvo writes each one before its time and sets none to publish, so the person checks them in the calendar and schedules the ones they keep.
+- **Draft, then place.** `create_post` without `channels` returns drafts and places nothing, so the workflow can send them to the person first.
+- **The team's approval.** On a brand that needs approval, a reviewer, an admin or the owner decides each post too. [Approvals](https://skryvo.ai/docs/using/approvals/).
+- **Plan topics instead of posts.** [`plan`](https://skryvo.ai/docs/tools/plan/) and [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/) add planned topics: Skryvo writes each one before its time and sets none to publish, so the person checks them in the calendar and schedules the ones they keep.
 
 Any scheduled post can be moved, changed or cancelled in the calendar before it goes out.
 

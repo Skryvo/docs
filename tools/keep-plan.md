@@ -1,12 +1,13 @@
-# Accept a plan
+# Keep plan rows
 
 > Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
 
 | | |
 |---|---|
-| MCP tool | `accept_plan` |
+| MCP tool | `keep_plan` |
 | REST route | `POST /api/v1/agent/calendar/accept` |
-| Changes anything | Yes. An agent asks the person before it calls it. |
+| Earlier names | `accept_plan`, still answered with their old arguments. |
+| Changes anything | Yes. A post, article or reply it places waits for the person's yes. |
 | Cost | Free. |
 
 ## What it does
@@ -17,21 +18,21 @@ Adds the rows of a plan the person keeps to the calendar as planned topics, each
 
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
-| `items` | object[] | Yes | The plan rows the person keeps. |
+| `rows` | object[] | Yes | The plan rows the person keeps. |
 
 ## Example
 
-An agent calls `accept_plan` with these arguments:
+An agent calls `keep_plan` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
-  "items": [
+  "rows": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-22",
       "time": "09:00",
-      "content_type": "social_media",
-      "platform": "linkedin",
-      "topic": "Behind the counter: our roasting day"
+      "content_type": "social",
+      "topic": "The week view",
+      "platform": "linkedin"
     }
   ]
 }
@@ -66,8 +67,8 @@ The reply, HTTP 201:
 
 ## What it costs
 
-Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 
-Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/accept-plan/
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/keep-plan/

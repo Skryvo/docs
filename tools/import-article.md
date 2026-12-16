@@ -6,6 +6,7 @@
 |---|---|
 | MCP tool | `import_article` |
 | REST route | `POST /api/v1/agent/articles/import` |
+| Earlier names | None. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | Free, within the plan's monthly article imports. |
 
@@ -22,11 +23,11 @@ Headings, lists, tables, links and pictures come with it.
 | `text` | string | No | The article as markdown or HTML, at most 60,000 characters. |
 | `url` | string | No | A public address to read the article from, instead of text. |
 | `title` | string | No | Omitted, the title Skryvo reads from the article. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `brand_id` | string | No | A brand by name or id; omitted, the person's default brand. |
 
 ## Example
 
-An agent calls `import_article` with these arguments:
+An agent calls `import_article` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -67,7 +68,7 @@ The reply:
 
 ## What it costs
 
-Free, within the plan's monthly article imports. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free, within the plan's monthly article imports. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

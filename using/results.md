@@ -8,6 +8,12 @@ The **Performance** page reports how your published posts and articles did: reac
 
 Each post published through Skryvo is read from its platform at 1 hour, 24 hours, 7, 30, 60 and 90 days. A post you posted yourself counts too once you mark it **I posted it** with its link and a connected account can read it back.
 
+The 90-day reading is the last: a post is not read again after it, and its readings stay. The Performance page and a client report read those stored readings for any dates, up to a year at a time: the last 7, 30 or 90 days, this or last month, this or last quarter, the last 12 months, or dates you pick. A period past 92 days draws its trend by week. `results` covers the last 7, 30 or 90 days.
+
+## Where each number comes from
+
+Every number says where it came from and when: each channel names its newest reading, and each post names its platform (or Google Search Console for an article), which reading it is (1 hour to 90 days) and when it was read. Totals add each post's latest reading. A number no platform gave reads as not read yet, or as a number those platforms don't give, never as 0. A CSV export carries the source, reading and time for each post.
+
 | Channel | What is read |
 |---|---|
 | X, Facebook Pages, Instagram, Threads, Pinterest | The platform's own numbers for the post |
@@ -30,7 +36,7 @@ For each channel, the hour with the best engagement rate among its own posts, on
 
 ## Share and export
 
-On a paid plan, **Share report** makes a link to one brand's results for a client, for 30 days, which you can withdraw. Posts export as CSV.
+On a paid plan, **Client report** makes one brand's report for the period on the page, in that brand's name and logo. Pick **Prepared by** to add one of your own brands, such as your agency, with its name and logo, and pick what it shows: headline numbers and trend, results by channel, top posts, what was published, and what we learned. **Copy link** makes a link a client opens without an account for 30 days, which you can withdraw from the link icon; while it opens, the client can download the same report as a PDF from it. **Download PDF** makes that PDF for you to send. The page ends with a small "Made with Skryvo" line, and each PDF page names Skryvo in its footer. Posts also export as CSV.
 
 Each piece also has a Results tab in the editor with every place it went out.
 
@@ -41,7 +47,7 @@ Each piece also has a Results tab in the editor with every place it went out.
 
 ## From an agent
 
-[`post_results`](https://skryvo.ai/docs/tools/post-results/) returns the report for 7, 30 or 90 days. [`article_results`](https://skryvo.ai/docs/tools/article-results/) reports one article.
+[`results`](https://skryvo.ai/docs/tools/results/) returns the report for 7, 30 or 90 days, or with `article` one article's.
 
 ---
 

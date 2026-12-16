@@ -1,0 +1,93 @@
+# The inbox
+
+> Comments, mentions and reviews for every brand in one queue, sorted so what needs a person comes first, each reply drafted in the brand's voice.
+
+**Inbox** in the sidebar gathers what people write to a brand's connected accounts, sorts it so what needs a person comes first, and drafts each reply in the brand's voice. A reply goes out when a person approves it. The inbox is on every plan; the owner, admins, editors and reviewers all see it.
+
+## Where it reads
+
+Each connected account is read about every 15 minutes. A first read looks back 7 days, and 30 for reviews.
+
+| Account | What arrives | Replying from Skryvo |
+|---|---|---|
+| Bluesky | Replies, mentions and quotes | Yes |
+| Mastodon | Mentions and direct posts | Yes; a direct post stays direct. An account connected before the inbox reconnects once to allow reading. |
+| Google Business Profile | Reviews, with their stars | Yes, as the review's reply |
+| YouTube | Comments on the channel's videos | Waits for Google's review of the permission to comment; until then each item links to YouTube |
+| Instagram, Facebook Pages | Comments | Waits for Meta's review of the comment permissions |
+
+Not read: X, LinkedIn, Threads, TikTok, Reddit and Medium, and direct messages on Instagram, Facebook and Bluesky. Each waits on its platform's API or review. Skryvo does not track what is said about a brand anywhere else.
+
+Above the queue, an account that needs reconnecting, or whose access ends within 7 days, is named with **Reconnect**, and each account shows when it was last read.
+
+## How a message is sorted
+
+Each new message is sorted as a **Buying question**, **Complaint**, **Question**, **Praise** or **Spam**, with its tone and language. Words about money or a legal matter, a complaint, or a review of 1 or 2 stars mark the thread **Needs a person**. **Needs you** lists the open messages, spam left out, most urgent first.
+
+## Reply times
+
+Each brand sets how soon it aims to answer, in **Inbox setup › Reply times**. By default it is 4 hours for buying questions, complaints and threads that need a person, 24 hours for other questions and 72 for praise. Each message counts down; a late one shows how late in red.
+
+## The draft
+
+For a new message that is not spam and does not need a person, Skryvo writes a first draft by itself. It reads the post, the whole thread, the brand's voice and facts and the team's past replies, answers in the language the person wrote in, and is told to add no price, offer or promise the brand's facts do not give. It learns from the changes people make to its drafts. For a thread that needs a person, it drafts only when someone presses **Write a draft**.
+
+Each reply Skryvo writes uses one inbox reply from the month's allowance; a reply in your own words uses none.
+
+| | Hobby | Pro | Team | Agency |
+|---|---|---|---|---|
+| Inbox replies a month | 300 | 1,000 | 3,000 | 10,000 |
+
+## Approve and send
+
+Read the draft, change it if you want, then press **Approve and send**: it goes out at once through the platform's own reply. On a thread that needs a person, sending opens only once you tick **I read this thread myself, and this reply is mine to send.** No rule, AI agent or automatic step can answer those threads. If the platform refuses the reply, the message keeps it and says why, so you can try again.
+
+| Role | In the inbox |
+|---|---|
+| Owner, Admin | Write, edit and send replies |
+| Editor | Write and send; on a brand whose posts need approval, their reply waits for a reviewer, who is told |
+| Reviewer | Approve a draft as written |
+
+## Working as a team
+
+- Give a message to someone, add tags and leave **Team notes** only your team sees.
+- A marker shows when someone else is looking at or replying to the same message.
+- Comments under one post are grouped under its title, with **Show more under this post** for the rest of the thread.
+- **Filter** by brand, channel, kind, status, category, tone or who has it, and save the filters as a view.
+- **Select** marks many messages done or ignored at once. On a computer, keyboard shortcuts move through the list, write, approve and send.
+- Hide a comment from public view on Instagram and Facebook, where the platform allows it.
+
+## Inbox setup
+
+Admins and the owner open **Inbox setup** from the gear:
+
+- **Reply times** per brand.
+- **Rules**: when a new message matches a kind, category, channel, tone or words it contains, tag it, give it to someone, hide it where the platform allows, or draft a saved reply. A rule never sends anything, and never hides a money, legal or complaint thread.
+- **Saved replies** with fields that fill in the person's name and the brand.
+- **Thanks**: off by default. Switched on, when someone simply says thanks or praises the brand, Skryvo sends one saved reply on its own. Never for a question, a buying question, money, a legal matter, a complaint or a low rating. Each reply sent this way shows under **Done**.
+
+## Alerts and the morning email
+
+Under **Settings › Notifications**, each person chooses in Skryvo and by email, in Skryvo only, or off for:
+
+- **Someone is waiting for an answer**: a buying question, a complaint or a money or legal matter arrived.
+- **Morning inbox email**: each morning while something waits, what needs you in each brand, with the drafts.
+- Reviewers are told when a draft waits for their approval.
+
+There are no push notifications.
+
+## Leads
+
+**Mark as lead** on a buying question keeps it as a lead with its author, post and brand. **Export leads as CSV**, or register a [webhook](https://skryvo.ai/docs/api/webhooks/) for `lead.created`.
+
+## Results
+
+**Performance** shows an Inbox card once the range holds a message: typical reply time, the share answered on time, messages received by kind and channel, and the share of Skryvo's drafts that went out as written, brand by brand.
+
+## From an agent
+
+[`waiting_for_me`](https://skryvo.ai/docs/tools/waiting-for-me/) lists the replies waiting for the person's yes and the messages no one has answered, and with an `item_id` reads one thread. [`change`](https://skryvo.ai/docs/tools/change/) writes or changes a reply and sends nothing, and [`approve`](https://skryvo.ai/docs/tools/approve/) sends it where the person let their assistant publish for that brand; otherwise Skryvo emails them a one-tap link. Threads that need a person are refused and wait in Skryvo.
+
+---
+
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/using/inbox/

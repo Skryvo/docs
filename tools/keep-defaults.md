@@ -6,7 +6,8 @@
 |---|---|
 | MCP tool | `keep_defaults` |
 | REST route | `POST /api/v1/agent/defaults` |
-| Changes anything | Yes. An agent asks the person before it calls it. |
+| Earlier names | None. |
+| Changes anything | Yes. A post, article or reply it places waits for the person's yes. |
 | Cost | Free. |
 
 ## What it does
@@ -19,11 +20,11 @@ Saves the person's choices as a brand's defaults, so later posts or articles use
 |---|---|---|---|
 | `kind` | string | Yes | post or article. |
 | `settings` | object | Yes | The values to keep. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `brand_id` | string | No | A brand by name or id; omitted, the person's default brand. |
 
 ## Example
 
-An agent calls `keep_defaults` with these arguments:
+An agent calls `keep_defaults` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -64,7 +65,7 @@ The reply:
 
 ## What it costs
 
-Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

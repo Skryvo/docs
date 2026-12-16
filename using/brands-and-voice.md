@@ -48,7 +48,7 @@ Training a voice on your samples, or answering the voice interview, uses one of 
 
 ## From an agent
 
-[`list_brands`](https://skryvo.ai/docs/tools/list-brands/) lists the brands and the default one. [`add_brand`](https://skryvo.ai/docs/tools/add-brand/) adds one from its website, the same setup the app runs. [`brand_design`](https://skryvo.ai/docs/tools/brand-design/) reads its look, and [`change_look`](https://skryvo.ai/docs/tools/change-look/) designs it again or keeps it.
+[`brand`](https://skryvo.ai/docs/tools/brand/) lists the brands and the default one, and with a brand's name reads its look. [`add_brand`](https://skryvo.ai/docs/tools/add-brand/) adds one from its website, the same setup the app runs, and [`brand_look`](https://skryvo.ai/docs/tools/brand-look/) designs it again or keeps it.
 
 ---
 

@@ -21,6 +21,17 @@ The **Calendar** holds every post and article you schedule, for every brand and 
 
 Posts go out on the quarter hour: :00, :15, :30 or :45. A time between moves to the next one.
 
+## Upload many posts
+
+**Upload posts**, at the top of the calendar, brings in a spreadsheet with one post on each row: a CSV file, which Excel, Google Sheets and Numbers can save, or rows pasted straight from a sheet, up to 100 posts at a time. **Download template** gives every column with three example rows.
+
+- Each row needs `date`, `time`, `channels` and `text`. `time_zone` takes a name such as Europe/London or an offset such as +05:30; left empty, the calendar's own zone is used. `brand` takes one of your brands' names; left empty, your default brand.
+- `channels` names platforms, such as LinkedIn or X, or accounts by their name. A platform takes the brand's account for it, the way a post with no account chosen does.
+- `pictures` holds picture addresses separated by spaces, and `video` names a video you uploaded to Skryvo; a row carries one or the other.
+- `first_comment`, `title` and `link` are optional, and so is each network's own setting, written as the network and the setting: `pinterest_board` names a board, `tiktok_privacy` says who can see a TikTok post, and `youtube_made_for_kids` answers YouTube's question. A TikTok row needs `tiktok_privacy`, and a YouTube row needs a video and `youtube_made_for_kids`.
+- Every row goes through the checks a single scheduled post does: the time is still ahead, the account is connected for that brand, the network gets the picture or video it needs and no more pictures than it takes, and the words fit. A row repeated in the table, a post already on the calendar at that time on that account, and X posts past the month's allowance are held back too. Each row's problems are named in plain words.
+- Nothing is scheduled until you press **Schedule**. Rows that pass are ticked; untick one to leave it out, edit a row that needs a fix and it is checked again, or remove it. The rows you schedule are checked once more first, and the rest stay in the list to fix.
+
 ## Posting times
 
 Each platform keeps up to four usual posting times. A new post takes the first one still ahead that day and not yet used on that platform. The [Performance](https://skryvo.ai/docs/using/results/) page can put your best measured hour first.
@@ -54,7 +65,7 @@ For Instagram, **Feed** shows the brand's grid as followers will see it: what go
 
 ## From an agent
 
-[`plan_calendar`](https://skryvo.ai/docs/tools/plan-calendar/) plans the rows and [`accept_plan`](https://skryvo.ai/docs/tools/accept-plan/) adds the ones the person keeps. [`list_scheduled_posts`](https://skryvo.ai/docs/tools/list-scheduled-posts/), [`change_post`](https://skryvo.ai/docs/tools/change-post/) and [`cancel_post`](https://skryvo.ai/docs/tools/cancel-post/) work on what is there.
+[`plan`](https://skryvo.ai/docs/tools/plan/) plans the rows and [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/) adds the ones the person keeps. [`find`](https://skryvo.ai/docs/tools/find/), [`change`](https://skryvo.ai/docs/tools/change/) and [`cancel`](https://skryvo.ai/docs/tools/cancel/) work on what is there.
 
 ---
 

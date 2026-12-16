@@ -1,13 +1,14 @@
 # Improve an article
 
-> Fixes those issues, adds an FAQ citing its sources or rewrites only disputed sentences, saved as a new version.
+> Checks an article's SEO for free, or fixes what the check found, adds an FAQ citing its sources or rewrites disputed sentences, as a new version.
 
 | | |
 |---|---|
 | MCP tool | `improve_article` |
-| REST route | `POST /api/v1/agent/articles/{article_id}/improve` |
+| REST routes | `POST /api/v1/agent/articles/{article_id}/improve`, `GET /api/v1/agent/articles/{article_id}/seo` |
+| Earlier names | `article_seo`, still answered with their old arguments. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
-| Cost | An article's first improvement is free; each one after costs one generation. |
+| Cost | The check is free. An article's first improvement is free; each one after costs one generation. |
 
 ## What it does
 
@@ -19,10 +20,11 @@ Improves an article and saves it as a new version; the earlier one stays in its 
 |---|---|---|---|
 | `article_id` | string | Yes | An article id, or its generation id. |
 | `goal` | string | No | seo, geo_citations or accuracy; default seo. |
+| `check_only` | boolean | No | true runs the free check: score, search phrase, word count and each issue. |
 
 ## Example
 
-An agent calls `improve_article` with these arguments:
+An agent calls `improve_article` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -62,7 +64,7 @@ The reply:
 
 ## What it costs
 
-An article's first improvement is free; each one after costs one generation. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+The check is free. An article's first improvement is free; each one after costs one generation. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

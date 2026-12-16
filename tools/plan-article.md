@@ -6,6 +6,7 @@
 |---|---|
 | MCP tool | `plan_article` |
 | REST route | `POST /api/v1/agent/articles/plan` |
+| Earlier names | None. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | Free. Uses one of the month's article plans, given back if planning fails. |
 
@@ -21,7 +22,7 @@ Then write it with [`write_article`](https://skryvo.ai/docs/tools/write-article/
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
 | `topic` | string | Yes | What it is about, 3 to 200 characters. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `brand_id` | string | No | A brand by name or id; omitted, the person's default brand. |
 | `length` | integer | No | Target word count. |
 | `tone` | string | No | Omitted, the brand's tone. |
 | `style` | string | No | how-to, listicle, comparison, case study, explainer, narrative, opinion, news, review or interview. |
@@ -36,7 +37,7 @@ Then write it with [`write_article`](https://skryvo.ai/docs/tools/write-article/
 
 ## Example
 
-An agent calls `plan_article` with these arguments:
+An agent calls `plan_article` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -134,7 +135,7 @@ The reply:
 
 ## What it costs
 
-Free. Uses one of the month's article plans, given back if planning fails. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free. Uses one of the month's article plans, given back if planning fails. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

@@ -12,7 +12,8 @@ Who the key belongs to and what the plan still allows.
 |---|---|---|
 | `GET /me` | Who this key belongs to | Below |
 | `GET /jobs/{job_id}` | Read a job | [`job_status`](https://skryvo.ai/docs/tools/job-status/) |
-| `GET /balance` | What this month still allows | [`balance`](https://skryvo.ai/docs/tools/balance/) |
+| `POST /jobs/{job_id}/cancel` | Cancel a job | [`job_status`](https://skryvo.ai/docs/tools/job-status/) |
+| `GET /balance` | What this month still allows | [`briefing`](https://skryvo.ai/docs/tools/briefing/) |
 | `POST /defaults` | Keep choices as the brand's defaults | [`keep_defaults`](https://skryvo.ai/docs/tools/keep-defaults/) |
 
 ### GET /me
@@ -32,10 +33,10 @@ Brands, their design and the look new pictures wear.
 
 | Route | What it does | Page |
 |---|---|---|
-| `GET /brands` | List brands | [`list_brands`](https://skryvo.ai/docs/tools/list-brands/) |
+| `GET /brands` | List brands | [`brand`](https://skryvo.ai/docs/tools/brand/) |
 | `POST /brands` | Add a brand from its website | [`add_brand`](https://skryvo.ai/docs/tools/add-brand/) |
-| `GET /design` | Read a brand's design | [`brand_design`](https://skryvo.ai/docs/tools/brand-design/) |
-| `POST /design/look` | Design or keep a brand's look | [`change_look`](https://skryvo.ai/docs/tools/change-look/) |
+| `GET /design` | Read a brand's design | [`brand`](https://skryvo.ai/docs/tools/brand/) |
+| `POST /design/look` | Design or keep a brand's look | [`brand_look`](https://skryvo.ai/docs/tools/brand-look/) |
 
 ## Channels
 
@@ -43,8 +44,8 @@ Connected accounts and every channel Skryvo offers.
 
 | Route | What it does | Page |
 |---|---|---|
-| `GET /channels` | List connected channels | [`list_channels`](https://skryvo.ai/docs/tools/list-channels/) |
-| `GET /platforms` | List every channel Skryvo offers | [`list_platforms`](https://skryvo.ai/docs/tools/list-platforms/) |
+| `GET /channels` | List connected channels | [`channels`](https://skryvo.ai/docs/tools/channels/) |
+| `GET /platforms` | List every channel Skryvo offers | [`channels`](https://skryvo.ai/docs/tools/channels/) |
 
 ## Posts
 
@@ -52,13 +53,13 @@ Write, design, schedule, change and review social posts.
 
 | Route | What it does | Page |
 |---|---|---|
-| `POST /drafts` | Write posts | [`write_post`](https://skryvo.ai/docs/tools/write-post/) |
-| `POST /pictures` | Design a picture for a post | [`design_picture`](https://skryvo.ai/docs/tools/design-picture/) |
+| `POST /drafts` | Write posts | [`create_post`](https://skryvo.ai/docs/tools/create-post/) |
+| `POST /pictures` | Design a picture for a post | [`picture`](https://skryvo.ai/docs/tools/picture/) |
 | `POST /posts` | Schedule a post | [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) |
-| `GET /posts` | List scheduled posts | [`list_scheduled_posts`](https://skryvo.ai/docs/tools/list-scheduled-posts/) |
-| `PATCH /posts/{post_id}` | Move a post or change its words | [`change_post`](https://skryvo.ai/docs/tools/change-post/) |
-| `DELETE /posts/{post_id}` | Cancel a scheduled post | [`cancel_post`](https://skryvo.ai/docs/tools/cancel-post/) |
-| `POST /posts/{post_id}/review` | Approve or send back a team post | [`review_post`](https://skryvo.ai/docs/tools/review-post/) |
+| `GET /posts` | List scheduled posts | [`find`](https://skryvo.ai/docs/tools/find/) |
+| `PATCH /posts/{post_id}` | Move a post or change its words | [`change`](https://skryvo.ai/docs/tools/change/) |
+| `DELETE /posts/{post_id}` | Cancel a scheduled post | [`cancel`](https://skryvo.ai/docs/tools/cancel/) |
+| `POST /posts/{post_id}/review` | Approve or send back a team post | [`approve`](https://skryvo.ai/docs/tools/approve/) |
 
 ## Articles
 
@@ -68,12 +69,12 @@ Plan, write, check, improve and publish blog articles.
 |---|---|---|
 | `POST /articles/plan` | Plan an article | [`plan_article`](https://skryvo.ai/docs/tools/plan-article/) |
 | `POST /articles` | Write a planned article | [`write_article`](https://skryvo.ai/docs/tools/write-article/) |
-| `GET /articles/{article_id}` | Read an article's progress | [`article_status`](https://skryvo.ai/docs/tools/article-status/) |
+| `GET /articles/{article_id}` | Read an article's progress | [`job_status`](https://skryvo.ai/docs/tools/job-status/) |
 | `POST /articles/{article_id}/publish` | Publish an article to a blog | [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) |
-| `GET /articles/{article_id}/seo` | Check an article's SEO | [`article_seo`](https://skryvo.ai/docs/tools/article-seo/) |
+| `GET /articles/{article_id}/seo` | Check an article's SEO | [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) |
 | `POST /articles/{article_id}/improve` | Improve an article | [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) |
 | `POST /articles/import` | Bring in the person's own article | [`import_article`](https://skryvo.ai/docs/tools/import-article/) |
-| `POST /articles/{article_id}/posts` | Turn an article into posts | [`repurpose_article`](https://skryvo.ai/docs/tools/repurpose-article/) |
+| `POST /articles/{article_id}/posts` | Turn an article into posts | [`create_post`](https://skryvo.ai/docs/tools/create-post/) |
 
 ## Calendar
 
@@ -81,8 +82,8 @@ Plan a week or a month of posts.
 
 | Route | What it does | Page |
 |---|---|---|
-| `POST /calendar/plan` | Plan a week or a month of posts | [`plan_calendar`](https://skryvo.ai/docs/tools/plan-calendar/) |
-| `POST /calendar/accept` | Add plan rows to the calendar | [`accept_plan`](https://skryvo.ai/docs/tools/accept-plan/) |
+| `POST /calendar/plan` | Plan a week or a month of posts | [`plan`](https://skryvo.ai/docs/tools/plan/) |
+| `POST /calendar/accept` | Add plan rows to the calendar | [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/) |
 
 ## Writing
 
@@ -90,10 +91,10 @@ Emails, product listings and ad copy.
 
 | Route | What it does | Page |
 |---|---|---|
-| `POST /ads` | Write ad copy | [`write_ad`](https://skryvo.ai/docs/tools/write-ad/) |
-| `GET /content` | Find earlier work | [`find_content`](https://skryvo.ai/docs/tools/find-content/) |
-| `POST /emails` | Write an email | [`write_email`](https://skryvo.ai/docs/tools/write-email/) |
-| `POST /listings` | Write a product listing | [`write_listing`](https://skryvo.ai/docs/tools/write-listing/) |
+| `POST /ads` | Write ad copy | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
+| `GET /content` | Find earlier work | [`find`](https://skryvo.ai/docs/tools/find/) |
+| `POST /emails` | Write an email | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
+| `POST /listings` | Write a product listing | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
 
 ## Videos
 
@@ -101,9 +102,9 @@ Upload the person's own videos to post.
 
 | Route | What it does | Page |
 |---|---|---|
-| `GET /videos` | List ready videos | [`list_videos`](https://skryvo.ai/docs/tools/list-videos/) |
-| `POST /videos` | Open a video upload | [`add_video`](https://skryvo.ai/docs/tools/add-video/) |
-| `POST /videos/{video_id}/finish` | Finish a video upload | [`finish_video`](https://skryvo.ai/docs/tools/finish-video/) |
+| `GET /videos` | List ready videos | [`find`](https://skryvo.ai/docs/tools/find/) |
+| `POST /videos` | Open a video upload | [`add_media`](https://skryvo.ai/docs/tools/add-media/) |
+| `POST /videos/{video_id}/finish` | Finish a video upload | [`add_media`](https://skryvo.ai/docs/tools/add-media/) |
 
 ## Results
 
@@ -111,8 +112,19 @@ How published posts and articles did.
 
 | Route | What it does | Page |
 |---|---|---|
-| `GET /results` | How published posts did | [`post_results`](https://skryvo.ai/docs/tools/post-results/) |
-| `GET /articles/{article_id}/results` | How an article is doing | [`article_results`](https://skryvo.ai/docs/tools/article-results/) |
+| `GET /results` | How published posts did | [`results`](https://skryvo.ai/docs/tools/results/) |
+| `GET /articles/{article_id}/results` | How an article is doing | [`results`](https://skryvo.ai/docs/tools/results/) |
+
+## Inbox
+
+What people wrote to the brands, drafted and approved.
+
+| Route | What it does | Page |
+|---|---|---|
+| `GET /inbox` | What needs the person today | [`waiting_for_me`](https://skryvo.ai/docs/tools/waiting-for-me/) |
+| `GET /inbox/{item_id}` | Read an inbox item with its thread | [`waiting_for_me`](https://skryvo.ai/docs/tools/waiting-for-me/) |
+| `POST /inbox/{item_id}/draft` | Write or change a reply | [`change`](https://skryvo.ai/docs/tools/change/) |
+| `POST /inbox/{item_id}/approve` | Send an approved reply | [`approve`](https://skryvo.ai/docs/tools/approve/) |
 
 ## Webhooks
 
@@ -152,7 +164,7 @@ The workspace's webhook endpoints, newest first: address, events, whether it is 
 
 ### POST /webhooks
 
-Registers an https endpoint on the public internet for one or more events: post.published, post.failed, article.ready, article.failed, results.ready. Returns the endpoint with its signing `secret`, shown this once; store it to verify deliveries. A workspace keeps up to 3 on Hobby, 10 on Pro, 25 on Team, 50 on Agency. An account that can only read, before a trial or after a plan ends, adds none. Each delivery is a POST with `Skryvo-Event`, `Skryvo-Delivery` and `Skryvo-Signature: t=<unix seconds>,v1=<hex HMAC-SHA256>`, where the HMAC is keyed by the whole secret (`whsec_…`) over `<t>.<raw body>`. Compare in constant time and refuse a `t` more than five minutes old. Answer 2xx within 10 seconds; anything else is retried after 5 minutes, 30 minutes, 2, 6 and 12 hours, and an endpoint is paused after 15 failed tries in a row.
+Registers an https endpoint on the public internet for one or more events: post.published, post.failed, article.ready, article.failed, results.ready, lead.created, channel.disconnected, approval.waiting, inbox.needs_person, post.taking_off. Returns the endpoint with its signing `secret`, shown this once; store it to verify deliveries. A workspace keeps up to 3 on Hobby, 10 on Pro, 25 on Team, 50 on Agency. An account that can only read, before a trial or after a plan ends, adds none. Each delivery is a POST with `Skryvo-Event`, `Skryvo-Delivery` and `Skryvo-Signature: t=<unix seconds>,v1=<hex HMAC-SHA256>`, where the HMAC is keyed by the whole secret (`whsec_…`) over `<t>.<raw body>`. Compare in constant time and refuse a `t` more than five minutes old. Answer 2xx within 10 seconds; anything else is retried after 5 minutes, 30 minutes, 2, 6 and 12 hours, and an endpoint is paused after 15 failed tries in a row.
 
 ```json
 {

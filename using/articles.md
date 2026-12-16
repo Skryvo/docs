@@ -40,7 +40,7 @@ Copy puts formatted text and plain text on the clipboard. Export offers PDF, Wor
 
 ## From an agent
 
-[`plan_article`](https://skryvo.ai/docs/tools/plan-article/), then [`write_article`](https://skryvo.ai/docs/tools/write-article/) and [`article_status`](https://skryvo.ai/docs/tools/article-status/). [`article_seo`](https://skryvo.ai/docs/tools/article-seo/) checks it, [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) fixes it and [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) sends it to a blog.
+[`plan_article`](https://skryvo.ai/docs/tools/plan-article/), then [`write_article`](https://skryvo.ai/docs/tools/write-article/) and [`job_status`](https://skryvo.ai/docs/tools/job-status/). [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) checks it with `check_only: true` and otherwise fixes it, and [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) sends it to a blog.
 
 ---
 

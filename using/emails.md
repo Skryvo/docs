@@ -34,7 +34,7 @@ An email is set in the brand's fonts when its kit has them.
 
 ## From an agent
 
-[`write_email`](https://skryvo.ai/docs/tools/write-email/) writes one, and returns a summary first when the type was left out. A blog article can also become a newsletter draft through [Repurposing](https://skryvo.ai/docs/using/repurposing/).
+[`write_copy`](https://skryvo.ai/docs/tools/write-copy/) with `kind: "email"` writes one, and returns a summary first when the type was left out. A blog article can also become a newsletter draft through [Repurposing](https://skryvo.ai/docs/using/repurposing/).
 
 ---
 

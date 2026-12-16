@@ -55,7 +55,7 @@ A post that does not go out is marked failed on the calendar with WordPress's re
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) with the site's channel id; a blog never takes a social post.
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) with the site's channel id; a blog never takes a social post.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [WordPress on Skryvo](https://skryvo.ai/channels/wordpress/).
 

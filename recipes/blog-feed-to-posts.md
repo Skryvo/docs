@@ -15,9 +15,9 @@ Bringing an article in uses no generation and no AI: it counts against the month
 ## Steps
 
 1. **Bring it in.** [`import_article`](https://skryvo.ai/docs/tools/import-article/) with `url` set to the new article and `is_mine: true`. Only call it for articles that are yours to publish; that is what `is_mine` says.
-2. **Write the posts.** [`repurpose_article`](https://skryvo.ai/docs/tools/repurpose-article/) with the returned `article_id` and the `platforms` you post to.
-3. **Show them.** Send the posts to the person (an email, a chat message, or the Skryvo calendar).
-4. **Schedule.** On their yes, [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) with each post's `text`, the `channel_ids` from [`list_channels`](https://skryvo.ai/docs/tools/list-channels/), and `link` set to the article.
+2. **Write the posts.** [`create_post`](https://skryvo.ai/docs/tools/create-post/) with the returned `article_id` as `from_article` and the `platforms` you post to.
+3. **Place them.** [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) with each post's `text`, the `channel_ids` from [`channels`](https://skryvo.ai/docs/tools/channels/), and `link` set to the article.
+4. **The yes.** Each post waits on the calendar until the person approves it, on Skryvo's card in their assistant's chat, with the one-tap link Skryvo emails them or in the app, unless they let their assistant publish for that brand.
 
 ```bash
 curl -X POST https://api.skryvo.ai/api/v1/agent/articles/import \

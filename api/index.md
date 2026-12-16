@@ -8,7 +8,7 @@ Sign-in, errors, limits, webhooks and every route of the REST API.
 - [API errors (`Errors`)](https://skryvo.ai/docs/api/errors/): What each HTTP error from the API means, with the body it carries and what to do about it.
 - [API rate limits and plan limits (`Limits`)](https://skryvo.ai/docs/api/limits/): How many calls a key may make, the limits on a single call, and what each plan allows a month.
 - [API reference (`Reference`)](https://skryvo.ai/docs/api/reference/): Every route of the REST API, grouped by what it works on, each linked to its full page.
-- [Webhooks](https://skryvo.ai/docs/api/webhooks/): Get a signed POST when a post is published or fails, an article is ready, or results come in.
+- [Webhooks](https://skryvo.ai/docs/api/webhooks/): Signed POSTs when a post goes out, fails or takes off, an article or results are ready, a lead is marked, a channel needs reconnecting or something needs you.
 - [Calls that answer later](https://skryvo.ai/docs/api/answer-later/): Send a callback_url with a long call and get a 202 at once; the answer arrives signed at your address, or by polling the job.
 
 ---

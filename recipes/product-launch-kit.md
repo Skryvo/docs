@@ -17,10 +17,10 @@
 
 | Piece | Tool | What to pass |
 |---|---|---|
-| Listing | [`write_listing`](https://skryvo.ai/docs/tools/write-listing/) | `product`, 1 to 10 `features`, `marketplace` |
-| Ads | [`write_ad`](https://skryvo.ai/docs/tools/write-ad/) | `product`, `platforms` such as `google_ads` or `meta_ads`, `goal`, `variations` |
-| Email | [`write_email`](https://skryvo.ai/docs/tools/write-email/) | `about`, `email_type: "announcement"` |
-| Posts | [`write_post`](https://skryvo.ai/docs/tools/write-post/) | `topic`, up to 4 `platforms` |
+| Listing | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "listing"`, the product as `about`, 1 to 10 `features`, `marketplace` |
+| Ads | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "ad"`, `about`, `platforms` such as `google_ads` or `meta_ads`, `goal`, `variations` |
+| Email | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "email"`, `about`, `email_type: "announcement"` |
+| Posts | [`create_post`](https://skryvo.ai/docs/tools/create-post/) | `about`, up to 4 `platforms` |
 
 When the marketplace or the email type is left out, the first call writes nothing and returns a summary of every setting, where it came from and the cost; call again with `confirmed: true` once the person agrees. In the app the same pieces are under **Generate Content**: **Product description**, **Ad Copy**, **Email** and **Social**.
 

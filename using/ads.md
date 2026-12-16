@@ -41,7 +41,7 @@ A variation is ready when it breaks no limit and no platform rule. Fixes are fre
 
 ## From an agent
 
-[`write_ad`](https://skryvo.ai/docs/tools/write-ad/) writes ad copy for each named ad platform.
+[`write_copy`](https://skryvo.ai/docs/tools/write-copy/) with `kind: "ad"` writes ad copy for each named ad platform.
 
 ---
 

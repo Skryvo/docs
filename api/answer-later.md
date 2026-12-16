@@ -2,7 +2,7 @@
 
 > Send a callback_url with a long call and get a 202 at once; the answer arrives signed at your address, or by polling the job.
 
-Some calls take a minute or more: [`write_post`](https://skryvo.ai/docs/tools/write-post/) (`POST /api/v1/agent/drafts`), [`design_picture`](https://skryvo.ai/docs/tools/design-picture/) (`POST /api/v1/agent/pictures`), [`plan_article`](https://skryvo.ai/docs/tools/plan-article/) (`POST /api/v1/agent/articles/plan`) and [`job_status`](https://skryvo.ai/docs/tools/job-status/) (`GET /api/v1/agent/jobs/{job_id}`). A tool that waits on an answer, such as an automation step with a time limit, can pass `callback_url` instead and carry on. Without it, nothing changes: the call answers when the work is done, as before.
+Some calls take a minute or more: [`create_post`](https://skryvo.ai/docs/tools/create-post/) (`POST /api/v1/agent/drafts`), [`picture`](https://skryvo.ai/docs/tools/picture/) (`POST /api/v1/agent/pictures`), [`plan_article`](https://skryvo.ai/docs/tools/plan-article/) (`POST /api/v1/agent/articles/plan`), [`job_status`](https://skryvo.ai/docs/tools/job-status/) (`GET /api/v1/agent/jobs/{job_id}`) and [`job_status`](https://skryvo.ai/docs/tools/job-status/) (`GET /api/v1/agent/jobs/{job_id}`). A tool that waits on an answer, such as an automation step with a time limit, can pass `callback_url` instead and carry on. Without it, nothing changes: the call answers when the work is done, as before.
 
 ## When to use it
 
@@ -33,6 +33,7 @@ When the work ends, Skryvo POSTs to `callback_url`:
 |---|---|---|
 | `job.done` | A long call finished | Posted to a call's own `callback_url`, never to a webhook. `data` is the job, with the route's answer. |
 | `job.failed` | A long call could not finish | Posted to a call's own `callback_url`, never to a webhook. `data` is the job, with the refusal; nothing was charged. |
+| `job.cancelled` | A long call was cancelled | Posted to a call's own `callback_url`, never to a webhook. `data` is the job; what it charged was handed back. |
 
 ```json
 {

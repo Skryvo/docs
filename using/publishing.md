@@ -38,7 +38,7 @@ TikTok and YouTube ask one question about every post: who can see it, or whether
 
 ## After it posts
 
-Up to five comments can go out at their own times after a post, the first as soon as it is live and the last within a day. On X, Bluesky, Mastodon and Threads they form a thread; on Instagram, Facebook and LinkedIn each answers the post. A comment can carry one picture on X, Bluesky, Mastodon, Threads and Facebook; Instagram and LinkedIn comments are text only. On X, Bluesky and LinkedIn, a comment or a repost can come from another of your accounts on the same network. With **Follow up winners** on (**Automations › After posting**), a post that reaches twice its account's usual engagement within a day gets a follow-up comment Skryvo writes, which waits for your approval. These run only where the platform's permissions allow; where a platform has yet to approve them, the app says so.
+Up to five comments can go out at their own times after a post, the first as soon as it is live and the last within a day. On X, Bluesky, Mastodon and Threads they form a thread; on Instagram, Facebook and LinkedIn each answers the post. A comment can carry one picture on X, Bluesky, Mastodon, Threads and Facebook; Instagram and LinkedIn comments are text only. On X, Bluesky and LinkedIn, a comment or a repost can come from another of your accounts on the same network. With **Follow up winners** on (**Automations › After posting**), a post that reaches twice its account's usual engagement within a day gets a follow-up comment Skryvo writes, which waits for your approval. With **Repost evergreen winners** on, such a post on X, Bluesky, Mastodon or LinkedIn gets a repost from the account that posted it, which waits for your approval too. These run only where the platform's permissions allow; where a platform has yet to approve them, the app says so.
 
 Comments on Instagram, Facebook and Threads need a Meta permission that Skryvo asks for when you connect. An account connected before 11 December 2026 shows **Reconnect <account> to allow comments** where you add comments, and **Reconnect for comments** on its card, until you sign in again once from **Settings › Connected Accounts**. A comment that could not post says why under **Automations › After posting**, such as a sign-in that ended or a post that was deleted.
 
@@ -56,11 +56,11 @@ A finished article goes to WordPress, WordPress.com, Ghost, Blogger or Dev.to fr
 | The X post stops | The month's X posts are used up | Other channels keep posting; X posts again next month |
 | Waiting for approval | The brand needs approval | A reviewer decides in [Approvals](https://skryvo.ai/docs/using/approvals/) |
 
-Skryvo renews each account's access before it lapses. A post refused for access is renewed and sent once more before it stops. Each channel's own reasons and fixes are on its [channel page](https://skryvo.ai/docs/channels/).
+Skryvo renews each account's access before it lapses. A post refused for access is renewed and sent once more before it stops. Once a day Skryvo checks every connected account. When one's access has ended, or ends within 7 days with no way to renew it, the workspace owner gets an email naming the account and why, then one a week while it stays that way; **Settings › Notifications** turns it off. Each channel's own reasons and fixes are on its [channel page](https://skryvo.ai/docs/channels/).
 
 ## From an agent
 
-[`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) schedules one post per channel; [`list_scheduled_posts`](https://skryvo.ai/docs/tools/list-scheduled-posts/) shows each post's status, `posted_url` and any `publish_error`. [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) sends an article to a blog.
+[`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) schedules one post per channel; [`find`](https://skryvo.ai/docs/tools/find/) with `kind: "scheduled"` shows each post's status, `posted_url` and any `publish_error`. [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) sends an article to a blog.
 
 ---
 

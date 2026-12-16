@@ -1,11 +1,12 @@
-# List channels
+# Channels
 
-> Your connected accounts and blog sites, and which brands use each. Inputs, an example and the cost of list_channels for agents and the API.
+> Your connected accounts and blogs, which need reconnecting and why, and what each one takes.
 
 | | |
 |---|---|
-| MCP tool | `list_channels` |
-| REST route | `GET /api/v1/agent/channels` |
+| MCP tool | `channels` |
+| REST routes | `GET /api/v1/agent/channels`, `GET /api/v1/agent/platforms` |
+| Earlier names | `list_channels`, `list_platforms`, still answered with their old arguments. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | Free. |
 
@@ -15,11 +16,16 @@ The accounts the person connected: id, platform, name, the brands that use it, s
 
 ## Inputs
 
-None.
+| Parameter | Type | Required | What it is |
+|---|---|---|---|
+| `brand` | string | No | A brand by name or id; omitted, the person's default brand. |
+| `platform` | string | No | One platform, with what it takes. |
+| `every` | boolean | No | Also every channel Skryvo offers, connected or not. |
+| `detail` | boolean | No | true gives every field and the full lists. |
 
 ## Example
 
-An agent calls `list_channels` with these arguments:
+An agent calls `channels` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {}
@@ -79,8 +85,8 @@ The reply:
 
 ## What it costs
 
-Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 
-Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/list-channels/
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/channels/

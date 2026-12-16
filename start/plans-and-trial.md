@@ -6,18 +6,19 @@ Prices are in US dollars. Every plan has every channel, unlimited scheduled post
 
 ## Plans
 
-| Plan | Monthly | Yearly | Generations a month | Image credits | People | Brand voices | X posts a month | Article imports a month | Webhook endpoints |
-|---|---|---|---|---|---|---|---|---|---|
-| Hobby | $15 | $149 | 150 | 75 | 2 | 2 | 60 | 50 | 3 |
-| Pro | $29 | $290 | 300 | 150 | 4 | 5 | 150 | 100 | 10 |
-| Team | $49 | $490 | 500 | 300 | Unlimited | 10 | 300 | 200 | 25 |
-| Agency | $99 | $990 | 1,500 | 800 | Unlimited | 25 | 600 | 500 | 50 |
+| Plan | Monthly | Yearly | Generations a month | Image credits | People | Brand voices | X posts a month | Article imports a month | Webhook endpoints | Inbox replies a month |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Hobby | $15 | $149 | 150 | 75 | 2 | 2 | 60 | 50 | 3 | 300 |
+| Pro | $29 | $290 | 300 | 150 | 4 | 5 | 150 | 100 | 10 | 1,000 |
+| Team | $49 | $490 | 500 | 300 | Unlimited | 10 | 300 | 200 | 25 | 3,000 |
+| Agency | $99 | $990 | 1,500 | 800 | Unlimited | 25 | 600 | 500 | 50 | 10,000 |
 
 - A researched blog article uses 2 generations. A batch of social posts for several platforms uses one.
 - Article plans are free: a month holds as many as the plan has generations, and a failed plan is given back.
 - On X, a post with a link counts as 10 posts, because X charges Skryvo far more for it. At the limit, X posts stop with a message and the other channels keep posting.
 - The humanizer: 25 a month on Hobby, unlimited on Pro, Team and Agency. Every plan also has an hourly limit: 10 an hour on Hobby, 20 on Pro and Team, 60 on Agency.
 - People: 2 on Hobby and 4 on Pro, you included, and as many as you need on Team and Agency, with no seats to buy. Usage stays on the owner's plan. See [Teams](https://skryvo.ai/docs/using/teams/).
+- An inbox reply is one reply Skryvo drafts in the [inbox](https://skryvo.ai/docs/using/inbox/); a reply in your own words uses none.
 - Paying yearly costs about ten months of the monthly price.
 
 ## The 7-day free trial
@@ -48,7 +49,7 @@ On every paid plan, this month's unused allowance moves either way in Plan & bil
 | Your own post or your own article brought in | No generation |
 | Scheduling, publishing and reading results | Nothing |
 
-The [`balance`](https://skryvo.ai/docs/tools/balance/) tool, or Plan & billing in the app, says what this month still allows. Cancel any time from billing settings: the plan stays active to the end of the period you paid for. Full pricing questions: [Pricing](https://skryvo.ai/pricing/).
+The [`briefing`](https://skryvo.ai/docs/tools/briefing/) tool, or Plan & billing in the app, says what this month still allows. Cancel any time from billing settings: the plan stays active to the end of the period you paid for. Full pricing questions: [Pricing](https://skryvo.ai/pricing/).
 
 ---
 

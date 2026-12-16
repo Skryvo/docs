@@ -14,6 +14,7 @@ Every part of the app, from a brand's voice to the results a post earns.
 - [Publishing and the live check (`Publishing`)](https://skryvo.ai/docs/using/publishing/): How a scheduled post goes out on time, how Skryvo checks it went live, and what happens when it cannot.
 - [Approvals](https://skryvo.ai/docs/using/approvals/): When a brand's posts need approval, editors' posts wait for a reviewer, an admin or the owner to approve them.
 - [Client review from a link (`Client review`)](https://skryvo.ai/docs/using/client-review/): Send a client a link to approve, ask for changes on, or comment on posts, with no account and no sign-in.
+- [The inbox (`Inbox`)](https://skryvo.ai/docs/using/inbox/): Comments, mentions and reviews for every brand in one queue, sorted so what needs a person comes first, each reply drafted in the brand's voice.
 - [Results and best times (`Results`)](https://skryvo.ai/docs/using/results/): How Skryvo reads each published post at fixed checkpoints, finds what worked and suggests when to post.
 - [Teams and roles (`Teams`)](https://skryvo.ai/docs/using/teams/): Invite people to work in your account with a role and chosen brands, with no seats to buy.
 - [Marketing emails (`Emails`)](https://skryvo.ai/docs/using/emails/): Write a marketing email in the brand's voice, with subject lines, a preheader and a Send-Ready score.

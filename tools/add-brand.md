@@ -6,7 +6,8 @@
 |---|---|
 | MCP tool | `add_brand` |
 | REST route | `POST /api/v1/agent/brands` |
-| Changes anything | Yes. An agent asks the person before it calls it. |
+| Earlier names | None. |
+| Changes anything | Yes. A post, article or reply it places waits for the person's yes. |
 | Cost | No monthly allowance. The plan sets how many brands an account holds. |
 
 ## What it does
@@ -22,7 +23,7 @@ Adds a brand and reads its voice, colours, fonts, logo and facts from its websit
 
 ## Example
 
-An agent calls `add_brand` with these arguments:
+An agent calls `add_brand` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -55,7 +56,7 @@ The reply, HTTP 202:
 
 ## What it costs
 
-No monthly allowance. The plan sets how many brands an account holds. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+No monthly allowance. The plan sets how many brands an account holds. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

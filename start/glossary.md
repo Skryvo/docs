@@ -8,7 +8,7 @@
 | Voice | How a brand writes: a style guide, its terms and approved examples, read from the website and the writing samples you add. Every writer uses it. A voice with no examples says so instead of guessing. |
 | Kit | The brand's logo, colour roles and fonts, read from its site and editable under Brands › Design. |
 | Look | The design every picture for a brand is made in: picture style, layout, where the title and logo sit. It is shown as three designed posts. |
-| Kept look | The look you chose with **Use this look** (or an agent's [`change_look`](https://skryvo.ai/docs/tools/change-look/) with `keep`). Pictures are designed in it until you change it. |
+| Kept look | The look you chose with **Use this look** (or an agent's [`brand_look`](https://skryvo.ai/docs/tools/brand-look/) with `keep`). Pictures are designed in it until you change it. |
 | Piece | One thing Skryvo made or you brought in: a post, an article, an email, an ad or a listing. **For this piece** steers the pictures of that one piece only. |
 | Channel | An account Skryvo publishes to: a LinkedIn profile, an Instagram account, a WordPress site, a Telegram channel. One sign-in can connect several, such as several Facebook Pages. |
 | Generation | One AI writing request, counted against the month's allowance. A batch of posts for several platforms is one generation; a researched article is 2. Writing your own words uses none. |

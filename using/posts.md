@@ -48,7 +48,7 @@ Each platform's limits (characters, pictures, video) are on its channel page, fo
 
 ## From an agent
 
-[`write_post`](https://skryvo.ai/docs/tools/write-post/) writes the drafts, [`design_picture`](https://skryvo.ai/docs/tools/design-picture/) designs their pictures and [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) puts them on the calendar after the person agrees.
+[`create_post`](https://skryvo.ai/docs/tools/create-post/) writes the drafts with their pictures, [`picture`](https://skryvo.ai/docs/tools/picture/) designs a picture again, and [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) puts them on the calendar, where each waits for the person's yes.
 
 ---
 

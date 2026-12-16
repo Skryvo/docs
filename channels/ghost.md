@@ -52,7 +52,7 @@ A post that does not go out is marked failed on the calendar with Ghost's reason
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) with the site's channel id; `as_draft` sends it to Ghost as a draft.
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) with the site's channel id; `as_draft` sends it to Ghost as a draft.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [Ghost on Skryvo](https://skryvo.ai/channels/ghost/).
 

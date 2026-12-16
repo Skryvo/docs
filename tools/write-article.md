@@ -6,13 +6,14 @@
 |---|---|
 | MCP tool | `write_article` |
 | REST route | `POST /api/v1/agent/articles` |
+| Earlier names | None. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | 2 generations, plus image credits for its pictures. A failed article is not charged. |
 
 ## What it does
 
 Writes the planned article in the background, about four minutes: researched, fact-checked and scored, the same article the app writes. Pass the person's chosen `headline`, their `answers` to the plan's questions and any `notes`. Tone, audience and point of view can change here; a new length, style or language needs a new plan. A failed article is not charged. Poll `GET /articles/{article_id}` or subscribe to `article.ready` and `article.failed`. Nothing is published.
-[`article_status`](https://skryvo.ai/docs/tools/article-status/) reports it while it writes and hands back the finished text.
+[`job_status`](https://skryvo.ai/docs/tools/job-status/) with the article's id reports it while it writes and hands back the finished text.
 
 ## Inputs
 
@@ -20,7 +21,7 @@ Writes the planned article in the background, about four minutes: researched, fa
 |---|---|---|---|
 | `plan_id` | string | Yes | A plan from plan_article. |
 | `headline` | string | No | The person's chosen headline. |
-| `answers` | string[] | No | [{question, answer}] for the plan's questions. |
+| `answers` | object[] | No | [{question, answer}] for the plan's questions. |
 | `notes` | string | No | Anything else for the writer. |
 | `pictures` | boolean | No | false for none, true for a cover. |
 | `inside_pictures` | integer | No | 0 to 3 more inside the article. |
@@ -33,7 +34,7 @@ Writes the planned article in the background, about four minutes: researched, fa
 
 ## Example
 
-An agent calls `write_article` with these arguments:
+An agent calls `write_article` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -84,7 +85,7 @@ The reply, HTTP 202:
 
 ## What it costs
 
-2 generations, plus image credits for its pictures. A failed article is not charged. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+2 generations, plus image credits for its pictures. A failed article is not charged. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 

@@ -33,7 +33,7 @@ A Complete score under 100 is honest when you have not given those details: the 
 
 ## From an agent
 
-[`write_listing`](https://skryvo.ai/docs/tools/write-listing/) writes a listing, and returns a summary first when the marketplace was left out.
+[`write_copy`](https://skryvo.ai/docs/tools/write-copy/) with `kind: "listing"` writes a listing, and returns a summary first when the marketplace was left out.
 
 ---
 

@@ -51,7 +51,7 @@ A post that does not go out is marked failed on the calendar with Dev.to's reaso
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/); `original_url` sets the canonical link.
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns the site with `kind: "blog"` and its id. Articles go through [`publish_article`](https://skryvo.ai/docs/tools/publish-article/); `original_url` sets the canonical link.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [Dev.to on Skryvo](https://skryvo.ai/channels/devto/).
 

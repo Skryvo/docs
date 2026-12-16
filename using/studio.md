@@ -52,7 +52,7 @@ Every save keeps a version; the save state in the top bar opens them.
 
 ## From an agent
 
-An agent designs pictures with [`design_picture`](https://skryvo.ai/docs/tools/design-picture/); editing one in the Studio happens in the app.
+An agent designs pictures with [`picture`](https://skryvo.ai/docs/tools/picture/); editing one in the Studio happens in the app.
 
 ---
 

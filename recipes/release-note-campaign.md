@@ -25,9 +25,9 @@
 |---|---|---|
 | 1. Plan | [`plan_article`](https://skryvo.ai/docs/tools/plan-article/) | `topic`, and `sources` with the release page (up to 3 pages) |
 | 2. Write | [`write_article`](https://skryvo.ai/docs/tools/write-article/) | `plan_id`, the chosen `headline`, the person's `answers` |
-| 3. Wait | [`article_status`](https://skryvo.ai/docs/tools/article-status/) | `article_id`, about once a minute until `done` |
-| 4. Posts | [`repurpose_article`](https://skryvo.ai/docs/tools/repurpose-article/) | `article_id`, `platforms` |
-| 5. Email | [`write_email`](https://skryvo.ai/docs/tools/write-email/) | `about`, `email_type: "newsletter"` or `"announcement"` |
+| 3. Wait | [`job_status`](https://skryvo.ai/docs/tools/job-status/) | the `article_id` as `job_id`, about every 30 seconds until `done` |
+| 4. Posts | [`create_post`](https://skryvo.ai/docs/tools/create-post/) | the `article_id` as `from_article`, `platforms` |
+| 5. Email | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "email"`, `about`, `email_type: "newsletter"` or `"announcement"` |
 
 ```bash
 curl -X POST https://api.skryvo.ai/api/v1/agent/articles/plan \

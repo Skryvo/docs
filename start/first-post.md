@@ -52,7 +52,7 @@ At its time Skryvo publishes the post through the platform's API, then reads it 
 
 ## Do the same from an AI agent
 
-Connect your agent ([Connect an agent](https://skryvo.ai/docs/agents/connect/)) and ask it for a post. It calls [`list_channels`](https://skryvo.ai/docs/tools/list-channels/), drafts with [`write_post`](https://skryvo.ai/docs/tools/write-post/), shows you the draft, and only after your yes calls [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/).
+Connect your agent ([Connect an agent](https://skryvo.ai/docs/agents/connect/)) and ask it for a post. It writes with [`create_post`](https://skryvo.ai/docs/tools/create-post/) and places the post on your calendar, where it waits for your yes: tap the link Skryvo emails you, or approve it in the app.
 
 ---
 

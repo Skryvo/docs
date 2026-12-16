@@ -53,7 +53,7 @@ Calls that write or design spend the person's monthly generations or image credi
 
 ## Knowing when a post is out
 
-Skryvo publishes each post at its time and reads it back. Register an HTTPS endpoint and Skryvo POSTs a signed event when a post is published or fails and when an article is ready: [Webhooks](https://skryvo.ai/docs/api/webhooks/). Or poll [`list_scheduled_posts`](https://skryvo.ai/docs/tools/list-scheduled-posts/), which returns each post's `status`, `publish_error` and `posted_url`.
+Skryvo publishes each post at its time and reads it back. Register an HTTPS endpoint and Skryvo POSTs a signed event when a post is published or fails and when an article is ready: [Webhooks](https://skryvo.ai/docs/api/webhooks/). Or poll [`find`](https://skryvo.ai/docs/tools/find/) with `kind: "scheduled"`, which returns each post's `status`, `publish_error` and `posted_url`.
 
 ---
 

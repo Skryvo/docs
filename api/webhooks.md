@@ -1,6 +1,6 @@
 # Webhooks
 
-> Get a signed POST when a post is published or fails, an article is ready, or results come in.
+> Signed POSTs when a post goes out, fails or takes off, an article or results are ready, a lead is marked, a channel needs reconnecting or something needs you.
 
 Instead of polling, register an HTTPS endpoint and Skryvo POSTs each event to it, signed with the endpoint's secret. Add one in the app or over the API, with a key or OAuth token, so a person, a script or an automation can subscribe.
 
@@ -20,8 +20,15 @@ Instead of polling, register an HTTPS endpoint and Skryvo POSTs each event to it
 | `article.ready` | An article finished writing | An article written through this API finished. Its full text is at `GET /articles/{article_id}`. |
 | `article.failed` | An article could not be written | An article written through this API stopped. It was not charged. |
 | `results.ready` | New numbers for a published post | A published post's numbers were read at a checkpoint: 1h, 24h, 7d, 30d, 60d or 90d after it went out. A number the platform does not give is null. |
+| `lead.created` | A message was marked as a lead | Someone on the team marked a message in the inbox as a lead, usually a buying question: who wrote it, where, their words and the post it sits under. |
+| `channel.disconnected` | A channel needs reconnecting | A channel's access ended (`reason: ended`), or ends within a week without a reconnect (`reason: ending`, with `days_left`). Sent once per channel and ending; `fix_url` opens the reconnect in Skryvo. |
+| `approval.waiting` | A post or reply waits for a yes | A post or an inbox reply was placed by an assistant or a teammate who doesn't decide, and waits for a yes on its exact words. `for_user_ids` are the people it waits for; `item_id` is what `approve` and `change` take. |
+| `inbox.needs_person` | A message needs a person | A buying question, a complaint, or a message about money or a legal matter arrived in the inbox. Sent once per message; the words stay in Skryvo. |
+| `post.taking_off` | A post is taking off | A published post reached twice or more its brand's usual engagement on that platform. Sent once per post. |
 
-An article scheduled to a blog fires the post events, with the blog's `platform`, such as `wordpress`. `milestone` is `1h`, `24h`, `7d`, `30d`, `60d` or `90d`; a number is null where the platform gives none, and `post_id` is null for a post made outside the calendar. The full text of a ready article comes from [`article_status`](https://skryvo.ai/docs/tools/article-status/).
+`channel.disconnected`, `approval.waiting`, `inbox.needs_person` and `post.taking_off` are the events an [AI assistant](https://skryvo.ai/docs/agents/overview/) hears too: each carries `say`, one sentence in the account's language to show or read aloud, and holds ids and names, never a message's words.
+
+An article scheduled to a blog fires the post events, with the blog's `platform`, such as `wordpress`. `milestone` is `1h`, `24h`, `7d`, `30d`, `60d` or `90d`; a number is null where the platform gives none, and `post_id` is null for a post made outside the calendar. The full text of a ready article comes from [`job_status`](https://skryvo.ai/docs/tools/job-status/).
 
 ## The request
 
@@ -51,14 +58,14 @@ The body of a `post.published` event:
     "status": "posted",
     "reason": null,
     "awaiting_approval": false,
-    "reviewer_approval": null,
+    "approval": null,
     "auto_publish": true,
     "text": "We just opened our new studio in Leeds. Come say hello this Saturday.",
     "topic": "New studio opening",
     "written": true,
     "publish_error": null,
     "posted_url": "https://www.linkedin.com/feed/1",
-    "open_in_skryvo": "https://app.skryvo.ai/calendar?date=2026-11-24"
+    "open_in_skryvo": "https://app.skryvo.ai/calendar?date=2026-11-24&post=c1a2b3c4d5"
   }
 }
 ```
@@ -109,7 +116,7 @@ Answer with any 2xx within 10 seconds. Anything else, or no answer, is tried aga
 | Route | What it does |
 |---|---|
 | `GET /webhooks` | The workspace's webhook endpoints, newest first: address, events, whether it is active or paused (and why), the last delivery and the failed tries in a row. The secret is never listed. |
-| `POST /webhooks` | Registers an https endpoint on the public internet for one or more events: post.published, post.failed, article.ready, article.failed, results.ready. Returns the endpoint with its signing `secret`, shown this once; store it to verify deliveries. |
+| `POST /webhooks` | Registers an https endpoint on the public internet for one or more events: post.published, post.failed, article.ready, article.failed, results.ready, lead.created, channel.disconnected, approval.waiting, inbox.needs_person, post.taking_off. Returns the endpoint with its signing `secret`, shown this once; store it to verify deliveries. |
 | `DELETE /webhooks/{webhook_id}` | Stops every delivery to the endpoint at once. Returns no body. |
 | `POST /webhooks/{webhook_id}/test` | Sends a sample of each subscribed event now, with `test: true`, and returns how each delivery went. A test is tried once and never retried; one that lands resumes a paused endpoint. |
 | `GET /webhooks/{webhook_id}/deliveries` | The endpoint's deliveries from the last 30 days, newest first, up to 50: event, status (`pending`, `delivered` or `failed`), tries, the endpoint's answer and when the next try is due. |
@@ -121,7 +128,7 @@ curl -X POST https://api.skryvo.ai/api/v1/agent/webhooks \
   -d '{"url": "https://example.com/skryvo", "events": ["post.published", "post.failed"]}'
 ```
 
-An endpoint's `url` must be HTTPS on a public address, and `events` one or more of the five. A workspace keeps endpoints up to its plan's limit: 3 on Hobby, 10 on Pro, 25 on Team and 50 on Agency. Each delivery keeps the event's body for 30 days, so the deliveries route can show it.
+An endpoint's `url` must be HTTPS on a public address, and `events` one or more of the events above. A workspace keeps endpoints up to its plan's limit: 3 on Hobby, 10 on Pro, 25 on Team and 50 on Agency. Each delivery keeps the event's body for 30 days, so the deliveries route can show it.
 
 ---
 

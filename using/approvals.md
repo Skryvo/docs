@@ -19,6 +19,8 @@ Open the brand's page and switch on **Posts need approval**. Only admins and the
 
 A post is decided once; a second decision is refused. Nothing waiting or sent back is published, whether by the schedule or by publish now. Posts by admins and the owner go straight out.
 
+Skryvo keeps each yes with the exact words, pictures, accounts and time it covered. A change by an editor or an assistant after the yes asks again; a decider's own edit in the app is their yes. The email to a decider carries a one-tap link that opens the post as it will go out, works for 7 days or until the post's time, and approves only that version.
+
 ## Who can do what
 
 | Role | On a brand that needs approval |
@@ -37,7 +39,7 @@ To have a client approve posts from a link without an account, see [Client revie
 
 ## From an agent
 
-An editor's agent that schedules on such a brand creates a waiting post, because the rule lives in the calendar itself. [`review_post`](https://skryvo.ai/docs/tools/review-post/) records a reviewer's, an admin's or the owner's decision.
+Any post an agent places waits for a yes, because the rule lives on Skryvo's server: it goes to the person whose assistant it is when they decide on that brand, and to its reviewers, admins and owner otherwise. A decider's agent gives their yes with [`approve`](https://skryvo.ai/docs/tools/approve/), which counts only where they turned on **My assistant may publish without asking** for the brand. Otherwise the yes is their own: **Approve** on Skryvo's card in their assistant's chat, a yes to their assistant's question where its app can ask one, or the one-tap link Skryvo emails them. The post then reads, for example, "Approved by Sam on the card in their assistant's chat" or "Approved by Sam when their assistant asked". [`change`](https://skryvo.ai/docs/tools/change/) with a `note` sends a post back.
 
 ---
 

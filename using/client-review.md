@@ -39,7 +39,7 @@ A link ends when its maker ends it, when it expires, when its maker leaves the w
 
 ## From an agent
 
-Client links are made in the app. An agent reads a post's state with [`list_scheduled_posts`](https://skryvo.ai/docs/tools/list-scheduled-posts/).
+Client links are made in the app. An agent reads a post's state with [`find`](https://skryvo.ai/docs/tools/find/).
 
 ---
 

@@ -4,8 +4,9 @@
 
 | | |
 |---|---|
-| MCP tool | `plan_calendar` |
+| MCP tool | `plan` |
 | REST route | `POST /api/v1/agent/calendar/plan` |
+| Earlier names | `plan_calendar`, still answered with their old arguments. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | One generation and one of the month's calendar plans. |
 
@@ -17,15 +18,15 @@ Plans a week or a month of social posts for a brand from `start_date`: each row 
 
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
-| `start_date` | string | Yes | YYYY-MM-DD. |
+| `start_date` | string | No | YYYY-MM-DD; omitted, today. |
 | `period` | string | No | week or month; default week. |
 | `topics` | string[] | No | What to focus on. |
 | `platforms` | string[] | No | Where to post. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `brand` | string | No | A brand by name or id; omitted, the person's default brand. |
 
 ## Example
 
-An agent calls `plan_calendar` with these arguments:
+An agent calls `plan` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
@@ -83,8 +84,8 @@ The reply:
 
 ## What it costs
 
-One generation and one of the month's calendar plans. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+One generation and one of the month's calendar plans. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 
-Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/plan-calendar/
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/plan/

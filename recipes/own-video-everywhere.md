@@ -14,10 +14,10 @@ The upload is free and counts against the plan's video storage. A caption Skryvo
 
 ## Steps
 
-1. **Open an upload.** [`add_video`](https://skryvo.ai/docs/tools/add-video/) with `name`, `size` in bytes and `mime` (`video/mp4` or `video/quicktime`, up to 1 GB). The reply holds an `id` and an `upload_url`.
+1. **Open an upload.** [`add_media`](https://skryvo.ai/docs/tools/add-media/) with `name`, `size` in bytes and `mime` (`video/mp4` or `video/quicktime`, up to 1 GB). The reply holds an `id` and an `upload_url`.
 2. **Send the file** with an HTTP PUT to `upload_url`.
-3. **Finish it.** [`finish_video`](https://skryvo.ai/docs/tools/finish-video/) with the `video_id`. A file Skryvo cannot read is refused with the reason.
-4. **Write the captions.** [`write_post`](https://skryvo.ai/docs/tools/write-post/), or your own words.
+3. **Finish it.** [`add_media`](https://skryvo.ai/docs/tools/add-media/) again, with only the `video_id`. A file Skryvo cannot read is refused with the reason.
+4. **Write the captions.** [`create_post`](https://skryvo.ai/docs/tools/create-post/), or your own words.
 5. **Schedule.** [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) with `by_channel`, giving each channel its own `text` and the `video_id`. YouTube also needs `title` and `youtube.made_for_kids`; TikTok needs the audience the person chose.
 
 ```bash

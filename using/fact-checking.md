@@ -42,7 +42,7 @@ The check covers figures, sources and product features. It does not judge opinio
 
 ## From an agent
 
-[`article_status`](https://skryvo.ai/docs/tools/article-status/) returns every claim with its verdict, its reason and its source links. [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) with `goal: "accuracy"` rewrites only the disputed sentences.
+[`job_status`](https://skryvo.ai/docs/tools/job-status/) with `detail: true` returns every claim with its verdict, its reason and its source links. [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) with `goal: "accuracy"` rewrites only the disputed sentences.
 
 ---
 

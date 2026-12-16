@@ -21,14 +21,14 @@ Wait the seconds in `Retry-After` before the next call.
 | Limit | Value |
 |---|---|
 | API keys per person | 10 |
-| Platforms in one `write_post` | 4 |
+| Platforms in one `create_post` | 4 |
 | A post's topic | 3 to 200 characters |
-| Plan rows in one `accept_plan` | 100 |
-| A video from `add_video` | MP4 or MOV, up to 1 GB |
+| Plan rows in one `keep_plan` | 100 |
+| A video from `add_media` | MP4 or MOV, up to 1 GB |
 
 ## What a plan allows a month
 
-The API spends the same allowance as the app. Prices and the trial are on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/); [`balance`](https://skryvo.ai/docs/tools/balance/) says what is left.
+The API spends the same allowance as the app. Prices and the trial are on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/); [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 | | Hobby | Pro | Team | Agency |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ The API spends the same allowance as the app. Prices and the trial are on [Plans
 | X posts | 60 | 150 | 300 | 600 |
 | Article imports | 50 | 100 | 200 | 500 |
 
-A post batch from `write_post` uses one generation; a researched article uses 2. On X, a post with a link counts as 10.
+A post batch from `create_post` uses one generation; a researched article uses 2. On X, a post with a link counts as 10.
 
 ---
 

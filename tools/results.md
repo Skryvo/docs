@@ -1,28 +1,31 @@
-# Post results
+# Results
 
-> Reach and engagement, best posting times and top posts for the days you ask about.
+> Reach and engagement, best posting times and top posts for the days you ask about, or one article's numbers.
 
 | | |
 |---|---|
-| MCP tool | `post_results` |
-| REST route | `GET /api/v1/agent/results` |
+| MCP tool | `results` |
+| REST routes | `GET /api/v1/agent/results`, `GET /api/v1/agent/articles/{article_id}/results` |
+| Earlier names | `post_results`, `article_results`, still answered with their old arguments. |
 | Changes anything | No. It reads, or returns a draft for the person to see. |
 | Cost | Free. |
 
 ## What it does
 
-The last 7, 30 or 90 days of published posts: totals against the period before, reach, engagements and clicks per channel, the best times to post, what stood out and the top ten posts.
+The last 7, 30 or 90 days of published posts: totals against the period before, reach, engagements and clicks per channel, the best times to post, what stood out and the top ten posts. Each channel names its source and its newest reading, each post its reading (1h to 90d); a number no platform gave is null, never 0.
 
 ## Inputs
 
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
+| `brand` | string | No | A brand by name or id; omitted, the person's default brand. |
 | `days` | integer | No | 7, 30 or 90; default 30. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `article` | string | No | An article's id, for its own results instead. |
+| `detail` | boolean | No | true gives every field and the full lists. |
 
 ## Example
 
-An agent calls `post_results` with these arguments:
+An agent calls `results` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {}
@@ -40,6 +43,8 @@ The reply:
 ```json
 {
   "days": 30,
+  "start": "2026-10-25",
+  "end": "2026-11-23",
   "as_of": "2026-11-23T06:00:00+00:00",
   "totals": {
     "posts": 24,
@@ -62,7 +67,9 @@ The reply:
   "channels": [
     {
       "platform": "linkedin",
+      "source": "linkedin",
       "access": "ok",
+      "asOf": "2026-11-23T06:00:00+00:00",
       "posts": 12,
       "measured": 12,
       "unmeasured": 0,
@@ -88,13 +95,17 @@ The reply:
       "text": "Posts that open with a question get 40% more engagement than your other posts.",
       "lift": 0.4,
       "sample": "6 posts vs 16 others · 30 days",
+      "posts": 6,
+      "others": 16,
+      "days": 30,
       "postIds": [
         "pub_1a2b"
       ],
       "action": {
         "type": "write_like",
         "hint": "open with a question"
-      }
+      },
+      "opener": "question"
     }
   ],
   "top_posts": []
@@ -103,8 +114,8 @@ The reply:
 
 ## What it costs
 
-Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 
-Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/post-results/
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/results/

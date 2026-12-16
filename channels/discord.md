@@ -2,7 +2,7 @@
 
 > What Skryvo posts to Discord, its limits, how to connect it, and why a post can fail.
 
-Discord can't schedule a message itself, but Skryvo can: pick a channel on Discord's own consent page and Skryvo posts your announcements there on schedule. No bot joins your server.
+Discord can't schedule a message itself, but Skryvo can. Pick a channel on Discord's own consent page, write the message or ask your AI agent for one, and choose a time; Skryvo posts it there with its images, up to Discord's 2,000 characters. No bot joins your server.
 
 ## What it can post
 
@@ -49,7 +49,7 @@ A post that does not go out is marked failed on the calendar with Discord's reas
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread.
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [Discord on Skryvo](https://skryvo.ai/channels/discord/).
 

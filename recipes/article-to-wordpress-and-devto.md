@@ -17,7 +17,7 @@ Open the article, press **Publish article**, tick your WordPress site and Dev.to
 ## With an agent or the API
 
 1. [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) with the `article_id`, the WordPress `channel_id` and a time `at`.
-2. Once it is out, [`article_results`](https://skryvo.ai/docs/tools/article-results/) lists where it went, each with its link.
+2. Once it is out, [`results`](https://skryvo.ai/docs/tools/results/) with its id as `article` lists where it went, each with its link.
 3. [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) again with the Dev.to `channel_id` and `original_url` set to the WordPress post's address.
 
 `as_draft: true` sends it to the blog now as a draft to review there, and returns its edit link. Connecting each blog: [WordPress](https://skryvo.ai/docs/channels/wordpress/) and [Dev.to](https://skryvo.ai/docs/channels/devto/).

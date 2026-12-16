@@ -52,7 +52,7 @@ A post that does not go out is marked failed on the calendar with Google Busines
 
 ## From an AI agent
 
-[`list_channels`](https://skryvo.ai/docs/tools/list-channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. `button` sets the update's button: learn_more, book, order, shop, sign_up or call.
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. `button` sets the update's button: learn_more, book, order, shop, sign_up or call.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [Google Business Profile on Skryvo](https://skryvo.ai/channels/google-business-profile/).
 

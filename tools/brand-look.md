@@ -1,12 +1,13 @@
-# Change the look
+# Change a brand's look
 
 > Designs your look again bolder, calmer, closer to your site or with another photo, or keeps the one on show.
 
 | | |
 |---|---|
-| MCP tool | `change_look` |
+| MCP tool | `brand_look` |
 | REST route | `POST /api/v1/agent/design/look` |
-| Changes anything | Yes. An agent asks the person before it calls it. |
+| Earlier names | `change_look`, still answered with their old arguments. |
+| Changes anything | Yes. A post, article or reply it places waits for the person's yes. |
 | Cost | Free, up to two new designs of the look. |
 
 ## What it does
@@ -18,16 +19,15 @@
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
 | `change` | string | Yes | design, closer, bolder, calmer, photo or keep. |
-| `brand_id` | string | No | A brand from list_brands; omitted, the person's default brand. |
+| `brand` | string | No | A brand by name or id; omitted, the person's default brand. |
 
 ## Example
 
-An agent calls `change_look` with these arguments:
+An agent calls `brand_look` with these arguments. Its answer opens with `say`, one or two sentences in the account's language to read aloud, then the fields:
 
 ```json
 {
-  "change": "bolder",
-  "brand_id": "bv_3c9d0e"
+  "change": "bolder"
 }
 ```
 
@@ -64,8 +64,8 @@ The reply:
 
 ## What it costs
 
-Free, up to two new designs of the look. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and the [`balance`](https://skryvo.ai/docs/tools/balance/) tool says what is left.
+Free, up to two new designs of the look. What a plan includes each month is on [Plans and the trial](https://skryvo.ai/docs/start/plans-and-trial/), and [`briefing`](https://skryvo.ai/docs/tools/briefing/) says what is left.
 
 ---
 
-Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/change-look/
+Skryvo docs, checked against the product on 23 November 2026: https://skryvo.ai/docs/tools/brand-look/
