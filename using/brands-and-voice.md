@@ -38,7 +38,7 @@ Edits you make to drafts can become suggestions for the voice. They show three a
 |---|---|---|---|---|
 | Brands | 2 | 5 | 10 | 25 |
 
-Training a voice on your samples, or answering the voice interview, uses one of the month's voice trainings; adding a brand uses none. At the brand limit, **Add a brand** leads to Plan & billing.
+Training a voice on your samples, or answering the voice interview, uses one of the month's voice trainings; adding a brand uses none. At the brand limit, **Add a brand** leads to Plan & billing. On Agency, **More brands** there adds brands in packs of 25, for $49 a month or $490 a year each, charged for the rest of the billing period at once; generations and image credits stay the plan's own.
 
 ## When something goes wrong
 
