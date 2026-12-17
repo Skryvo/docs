@@ -13,7 +13,7 @@ A connected agent can use the 26 [agent tools](https://skryvo.ai/docs/tools/) an
 - [`create_post`](https://skryvo.ai/docs/tools/create-post/): Writes a post for each platform in your brand's voice, with a picture in your look or your own photo. Named channels put it on your calendar to wait for your yes.
 - [`approve`](https://skryvo.ai/docs/tools/approve/): Your yes for one post or reply. Unless you let your assistant publish for that brand, you give it yourself: on the card in your chat, to your assistant's question, with the link Skryvo emails you, or in Skryvo.
 - [`change`](https://skryvo.ai/docs/tools/change/): Moves a post, changes its words or sends it back with a note; writes or changes a reply. Nothing is sent.
-- [`cancel`](https://skryvo.ai/docs/tools/cancel/): Takes a scheduled post off your calendar before it goes out.
+- [`cancel`](https://skryvo.ai/docs/tools/cancel/): Takes one post on one channel off your calendar before it goes out, once you confirm that exact post.
 - [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/): Full control over one post on several channels. It waits on your calendar for your yes, then Skryvo publishes it and checks it went live.
 - [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/): Adds the plan rows you keep to your calendar as planned topics. Nothing is published.
 - [`publish_article`](https://skryvo.ai/docs/tools/publish-article/): Schedules a finished article to a connected blog, where it waits for your yes, or sends it there as a draft.

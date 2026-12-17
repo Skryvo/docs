@@ -1,6 +1,6 @@
 # Cancel a post
 
-> Takes a scheduled post off your calendar before it goes out. Inputs, an example and the cost of cancel for agents and the API.
+> Takes one post on one channel off your calendar before it goes out, once you confirm that exact post.
 
 | | |
 |---|---|
@@ -19,6 +19,7 @@ Removes a scheduled post before it goes out. Returns no body.
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
 | `item_id` | string | Yes | A post id, as find with kind scheduled lists them. |
+| `confirm` | string | No | The code the first call answered with, sent only after the person said yes. |
 
 ## Example
 

@@ -11,7 +11,7 @@ Every tool an agent can call, with its inputs, an example and its cost.
 - [Design a picture (`picture`)](https://skryvo.ai/docs/tools/picture/): Designs the post's picture in your brand's look, at each platform's own size, inside its draft.
 - [Approve (`approve`)](https://skryvo.ai/docs/tools/approve/): The assistant's yes where the brand allows it; otherwise the person's own, on Skryvo's card, to the assistant's question or by the emailed link. Opens with say.
 - [Change (`change`)](https://skryvo.ai/docs/tools/change/): Moves a post, changes its words or sends it back with a note; writes or changes a reply. Nothing is sent.
-- [Cancel a post (`cancel`)](https://skryvo.ai/docs/tools/cancel/): Takes a scheduled post off your calendar before it goes out. Inputs, an example and the cost of cancel for agents and the API.
+- [Cancel a post (`cancel`)](https://skryvo.ai/docs/tools/cancel/): Takes one post on one channel off your calendar before it goes out, once you confirm that exact post.
 - [Schedule a post (`schedule_post`)](https://skryvo.ai/docs/tools/schedule-post/): Full control over one post on several channels. It waits on your calendar for your yes, then Skryvo publishes it and checks it went live.
 - [Channels (`channels`)](https://skryvo.ai/docs/tools/channels/): Your connected accounts and blogs, which need reconnecting and why, and what each one takes.
 - [Results (`results`)](https://skryvo.ai/docs/tools/results/): Reach and engagement, best posting times and top posts for the days you ask about, or one article's numbers.
