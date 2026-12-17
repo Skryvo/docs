@@ -36,7 +36,7 @@ An account the sign-in reaches is connected at once. When it reaches several, su
 
 After a post goes out, Skryvo reads it back from TikTok before it counts as published, and keeps its link. A post that went out but could not be read back stays published and is marked as not verified, so you can check it there.
 
-Skryvo does not read TikTok post results yet; posting is not affected.
+Each TikTok post has its own panel: who can see it, chosen from a list with nothing preset, an editable title, comments (and Duet and Stitch on a video), and the commercial content disclosure. Skryvo adds no music to a photo post. Skryvo does not read TikTok post results yet; posting is not affected.
 
 ## Why a post can fail
 
@@ -54,7 +54,7 @@ A post that does not go out is marked failed on the calendar with TikTok's reaso
 
 ## From an AI agent
 
-[`channels`](https://skryvo.ai/docs/tools/channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. Every TikTok post needs `tiktok_privacy`, chosen by the person (over REST, `tiktok.privacy`).
+[`channels`](https://skryvo.ai/docs/tools/channels/) returns this account's id and `can`: its word limit, required media, video limits, thread length, polls, comments, how a link appears, its own options and what the person must choose on each post. Read `can` at run time rather than hard-coding these rules. [`schedule_post`](https://skryvo.ai/docs/tools/schedule-post/) takes the account's id in `channel_ids`; `by_channel` gives it its own text, picture, video, options or thread. Every TikTok post needs `tiktok_privacy`, chosen by the person (over REST, `tiktok.privacy`), and waits for the person's own yes in Skryvo, where they see it with its other settings.
 
 The channel's marketing page, with its questions and the platform's own scheduling: [TikTok on Skryvo](https://skryvo.ai/channels/tiktok/).
 

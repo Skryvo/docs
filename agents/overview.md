@@ -77,6 +77,7 @@ Skryvo holds the approval on its own server, so the rule does not depend on an a
 - **The one-tap link.** Skryvo emails the person whose assistant placed it a signed link to the post as it will go out. It works for 7 days or until the post's time, and the yes covers only the version the page showed.
 - **[`approve`](https://skryvo.ai/docs/tools/approve/)** is the assistant's yes. It counts only where the person turned on **My assistant may publish without asking** for that brand in Skryvo (off by default, set only in the app by an admin or the owner, never by an agent). Otherwise it is the person's yes that counts: on the card, to the question, or with the link.
 - **Replies about money, a legal matter or a complaint** are always the person's, in Skryvo.
+- **A TikTok post** is always approved by the person in Skryvo, on the post or with the one-tap link, where they see who can see it, its title and its other TikTok settings; the card and the question send them there.
 - A draft (`draft: true`) sits on the calendar and posts nothing until a person sets it to.
 
 ## What the person sees in the chat

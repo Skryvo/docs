@@ -34,7 +34,7 @@ Each post waits on the calendar for the person's yes, unless they turned on **My
 
 **A draft:** `"draft": true` puts the post on the calendar at its time without posting it; the person posts it or switches it on in Skryvo. When every channel has its own `text`, the shared `text` may be empty.
 
-Over REST, TikTok settings go in a `tiktok` object: `privacy` (required), `allow_comments`, `allow_duet`, `allow_stitch`, `your_brand` and `branded_content`; an agent passes `tiktok_privacy`.
+Over REST, TikTok settings go in a `tiktok` object: `privacy` (required), `allow_comments`, `allow_duet`, `allow_stitch`, `your_brand`, `branded_content` and `title` (90 characters on a photo post, 2,200 on a video; left out, the post's own words); an agent passes `tiktok_privacy`, and the person approves the post in Skryvo.
 
 ## Inputs
 
