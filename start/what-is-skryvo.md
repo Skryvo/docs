@@ -30,7 +30,7 @@ Live today: LinkedIn, X, Facebook Page, Instagram, Threads, Bluesky, Mastodon, P
 
 ## What it does not do
 
-Skryvo makes no AI video: a post can carry a video you upload, and Skryvo writes the caption, title and timing around it. Its [inbox](https://skryvo.ai/docs/using/inbox/) reads some networks, not all, and its listening searches only Bluesky, Mastodon and YouTube. The full list is on [Known limits](https://skryvo.ai/docs/trust/known-limits/).
+Skryvo makes no AI video: a post can carry a video you upload, and Skryvo writes the caption, title and timing around it. Its [inbox](https://skryvo.ai/docs/using/inbox/) reads some networks, not all, and its listening searches Bluesky, Mastodon and YouTube, with Threads waiting on Meta's review. The full list is on [Known limits](https://skryvo.ai/docs/trust/known-limits/).
 
 ## Next
 

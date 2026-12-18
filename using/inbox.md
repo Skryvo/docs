@@ -33,6 +33,7 @@ Skryvo searches from the brand's own account on each network, so a network is se
 |---|---|
 | Bluesky | Public posts |
 | Mastodon | Posts the brand's own server knows. Every word needs the search permission, which an account connected before 16 December 2026 gets by reconnecting once; until then, one-word terms are read as hashtags. |
+| Threads | Public posts, once Meta approves Skryvo's search permission; until then Threads shows as waiting. Skryvo uses at most 1,000 of Threads' daily searches for each account, so a busy account waits for the next day. |
 | YouTube | Titles and descriptions of new videos, one search for every term. YouTube allows Skryvo a fixed number of searches a day for everyone, so on a busy day YouTube waits for the next day. |
 
 Posts written by or to the brand's accounts are left to the inbox's own reading, and a post found twice is one item. Each found post is sorted like any message, then judged on how likely it is about the brand, from the posts the team marked not relevant; below 60%, or spam, it leaves the queue and stays under **All**. **Not relevant** on a post teaches that judgement, and a person marked twice is muted; **Relevant after all** takes it back. Skryvo writes a first draft by itself only for someone looking to buy. A reply joins their public post and goes out only after a person approves it: never from a rule, the thanks switch or an assistant, even on a brand that lets its assistant publish.
@@ -40,10 +41,10 @@ Posts written by or to the brand's accounts are left to the inbox's own reading,
 | | Hobby | Pro | Team | Agency |
 |---|---|---|---|---|
 | Watch terms for each brand | 3 | 5 | 10 | 10 |
-| Searches a day on Bluesky and Mastodon | 4 | 8 | 24 | 24 |
+| Searches a day on Bluesky, Mastodon and Threads | 4 | 8 | 24 | 24 |
 | Searches a day on YouTube | 1 | 2 | 3 | 4 |
 
-Listening does not search X, Reddit, Instagram, Facebook, TikTok, LinkedIn, Threads, news sites or blogs, and gives no sentiment reports or share of voice.
+Listening does not search X, Reddit, Instagram, Facebook, TikTok, LinkedIn, news sites or blogs, and gives no sentiment reports or share of voice.
 
 ## How a message is sorted
 
