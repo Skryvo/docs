@@ -16,7 +16,7 @@ Write a post or a thread, or ask your agent for one, and put it on the calendar.
 
 ## Limits
 
-- 280 characters per post, 4,000 on X Premium
+- 280 characters per post, 25,000 on X Premium
 - Up to 4 images or one video per post
 - Threads and reposts
 
