@@ -2,7 +2,7 @@
 
 > The MCP server and the REST API, how an agent signs in, and what it does before it spends anything.
 
-An AI agent such as Claude, ChatGPT or Cursor works in a person's Skryvo account through 26 tools, each named for what the person wants done: a [`briefing`](https://skryvo.ai/docs/tools/briefing/) of what went live and what needs them, [`create_post`](https://skryvo.ai/docs/tools/create-post/) in a brand's voice, [`approve`](https://skryvo.ai/docs/tools/approve/), [`change`](https://skryvo.ai/docs/tools/change/), articles, results and replies in the [inbox](https://skryvo.ai/docs/using/inbox/). The tools run the same code as the app, so plan limits, brand settings, team roles and each platform's rules apply exactly as they do there.
+An AI agent such as Claude, ChatGPT or Cursor works in a person's Skryvo account through 25 tools, each named for what the person wants done: a [`briefing`](https://skryvo.ai/docs/tools/briefing/) of what went live and what needs them, [`create_post`](https://skryvo.ai/docs/tools/create-post/) in a brand's voice, [`approve`](https://skryvo.ai/docs/tools/approve/), [`change`](https://skryvo.ai/docs/tools/change/), articles, results and replies in the [inbox](https://skryvo.ai/docs/using/inbox/). The tools run the same code as the app, so plan limits, brand settings, team roles and each platform's rules apply exactly as they do there.
 
 Every answer opens with `say`: one or two sentences in the account's language that a voice assistant can read aloud. The fields follow, matching each tool's published output schema, and lists are short unless the call passes `detail: true`. Brands and channels can be named the way people say them ("the bakery", "my LinkedIn") as well as by id; a name that fits more than one is refused with each match's id.
 
@@ -19,7 +19,7 @@ Every tool has a REST route, so whatever an agent can do, a script can do too. T
 
 ## Earlier tool names
 
-The 30 names the server offered before 16 December 2026 still answer, with their old arguments, through the tool that now does the same work. Their descriptions start with "Deprecated", and a new agent uses the names below.
+The 27 names the server offered before 16 December 2026 still answer, with their old arguments, through the tool that now does the same work. Their descriptions start with "Deprecated", and a new agent uses the names below.
 
 | Earlier name | Now |
 |---|---|
@@ -39,9 +39,6 @@ The 30 names the server offered before 16 December 2026 still answer, with their
 | `change_look` | [`brand_look`](https://skryvo.ai/docs/tools/brand-look/) |
 | `article_status` | [`job_status`](https://skryvo.ai/docs/tools/job-status/) |
 | `article_seo` | [`improve_article`](https://skryvo.ai/docs/tools/improve-article/) |
-| `write_email` | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
-| `write_listing` | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
-| `write_ad` | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
 | `balance` | [`briefing`](https://skryvo.ai/docs/tools/briefing/) |
 | `plan_calendar` | [`plan`](https://skryvo.ai/docs/tools/plan/) |
 | `accept_plan` | [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/) |

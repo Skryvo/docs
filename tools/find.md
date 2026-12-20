@@ -18,7 +18,7 @@ What this account already made, newest first: id, kind, title, brand and date.
 
 | Parameter | Type | Required | What it is |
 |---|---|---|---|
-| `kind` | string | No | article, post, email, listing, ad, video or scheduled; omitted, all writing. |
+| `kind` | string | No | article, post, video or scheduled; omitted, all writing. |
 | `limit` | integer | No | Up to 50; default 20. |
 | `days` | integer | No | For scheduled: how far ahead, up to 90; default 30. |
 

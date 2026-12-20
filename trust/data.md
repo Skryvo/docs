@@ -9,7 +9,7 @@ This page summarises the [Privacy Policy](https://skryvo.ai/privacy/), which is 
 | Kind | What it is |
 |---|---|
 | Account | Your name, email address and profile picture. |
-| What you create | Topics, briefs, brand voices, drafts, posts, articles, emails, pictures, files you upload, your calendar and your feedback on each result. |
+| What you create | Topics, briefs, brand voices, drafts, posts, articles, pictures, files you upload, your calendar and your feedback on each result. |
 | Your brand | What Skryvo read from your website's pages and the public posts of the social accounts you added, to learn the voice, facts and look. It reads public pages only. |
 | Connected channels | The access tokens each platform gave, encrypted with Skryvo's own key. |
 | Keys and sign-ins | API keys and app tokens, stored only as hashes. |
@@ -31,7 +31,7 @@ The database, sign-in and file storage run on Google Cloud and Firebase. The API
 |---|---|
 | Your account and content | As long as you have the account, unless you delete it sooner. |
 | A connected channel's token | Until you disconnect it, which deletes the token at once. |
-| Free tools on skryvo.ai | Free articles and pictures are deleted 30 days after they are made. An email pasted to reply to is not kept after the reply. |
+| Free tools on skryvo.ai | Free articles and pictures are deleted 30 days after they are made. |
 | A webhook delivery | Its event's body, for 30 days, so the deliveries route can show it. |
 | Payment records | As long as tax law requires, even after the account is deleted. |
 

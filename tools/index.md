@@ -29,7 +29,6 @@ Every tool an agent can call, with its inputs, an example and its cost.
 - [Add a brand (`add_brand`)](https://skryvo.ai/docs/tools/add-brand/): Adds a brand and reads its voice, kit and facts from its website. Inputs, an example and the cost of add_brand for agents and the API.
 - [Add a photo or video (`add_media`)](https://skryvo.ai/docs/tools/add-media/): Keeps your own photo in your brand's photo library, ready for a post, or uploads your own video and makes it ready to post. Skryvo never makes video.
 - [Find earlier work (`find`)](https://skryvo.ai/docs/tools/find/): What you already made, your own videos or the posts on your calendar, with the ids the other tools take.
-- [Write copy (`write_copy`)](https://skryvo.ai/docs/tools/write-copy/): Writes a marketing email, a product listing or ad copy in your brand's voice. Nothing is sent or run.
 
 ---
 

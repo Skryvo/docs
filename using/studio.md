@@ -6,7 +6,7 @@ The **Studio** opens any picture Skryvo made, or one you bring, as a design with
 
 ## Open it
 
-- **Edit** on any picture in a post, an article, an email or a listing.
+- **Edit** on any picture in a post or an article.
 - **Design one** on an empty picture slot.
 - A tile in the **Library**.
 - **Edit in Studio** on a piece.

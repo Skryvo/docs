@@ -44,7 +44,6 @@ On every paid plan, this month's unused allowance moves either way in Plan & bil
 | A batch of social posts, one per platform | 1 generation |
 | A researched article | 2 generations, plus image credits for its pictures; a failed article is not charged |
 | An article plan | Free, one of the month's plans |
-| An email, ad copy or a product listing | 1 generation each |
 | A picture | Its image credits, shown before you generate |
 | Your own post or your own article brought in | No generation |
 | Scheduling, publishing and reading results | Nothing |

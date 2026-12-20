@@ -1,32 +1,30 @@
 # A product launch kit
 
-> A marketplace listing, ad copy, a launch email and launch posts for one product, all in the brand's voice.
+> Launch posts with pictures and a researched article for one product, all in the brand's voice.
 
 ## What you get
 
-- A product listing shaped for its marketplace: title, description and feature bullets.
-- Ad copy for each ad platform you name, in up to 6 variations.
-- A launch email: subject lines, preheader, body and a call to action.
-- Launch posts, one per platform.
+- Launch posts, one per platform, each written for its own limits, with a picture in the brand's look.
+- A researched article about the product, with its claims checked against your page and other sources.
 
 ## What it costs
 
-1 generation each for the listing, the ads, the email and the batch of posts: 4 in all. Skryvo runs no ad and sends no email.
+1 generation for the batch of posts and 2 for the article, plus image credits for the pictures. The article plan is free.
 
 ## Steps
 
 | Piece | Tool | What to pass |
 |---|---|---|
-| Listing | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "listing"`, the product as `about`, 1 to 10 `features`, `marketplace` |
-| Ads | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "ad"`, `about`, `platforms` such as `google_ads` or `meta_ads`, `goal`, `variations` |
-| Email | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) | `kind: "email"`, `about`, `email_type: "announcement"` |
 | Posts | [`create_post`](https://skryvo.ai/docs/tools/create-post/) | `about`, up to 4 `platforms` |
+| Article plan | [`plan_article`](https://skryvo.ai/docs/tools/plan-article/) | `topic`, and `sources` with the product page (up to 3 pages) |
+| Article | [`write_article`](https://skryvo.ai/docs/tools/write-article/) | `plan_id`, the chosen `headline`, the person's `answers` |
+| On the blog | [`publish_article`](https://skryvo.ai/docs/tools/publish-article/) | `article_id`, `channel_id`, `at` for a time |
 
-When the marketplace or the email type is left out, the first call writes nothing and returns a summary of every setting, where it came from and the cost; call again with `confirmed: true` once the person agrees. In the app the same pieces are under **Generate Content**: **Product description**, **Ad Copy**, **Email** and **Social**.
+In the app the same pieces are under **Generate Content**: **Social** and **Blog post**.
 
 ## What a person approves
 
-The summary before each piece is written, and each post before it is scheduled.
+Each post before it goes out, the article's plan before it is written, and the article before it is published.
 
 ---
 

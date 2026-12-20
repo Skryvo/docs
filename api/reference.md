@@ -85,16 +85,13 @@ Plan a week or a month of posts.
 | `POST /calendar/plan` | Plan a week or a month of posts | [`plan`](https://skryvo.ai/docs/tools/plan/) |
 | `POST /calendar/accept` | Add plan rows to the calendar | [`keep_plan`](https://skryvo.ai/docs/tools/keep-plan/) |
 
-## Writing
+## Content
 
-Emails, product listings and ad copy.
+What the account already made.
 
 | Route | What it does | Page |
 |---|---|---|
-| `POST /ads` | Write ad copy | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
 | `GET /content` | Find earlier work | [`find`](https://skryvo.ai/docs/tools/find/) |
-| `POST /emails` | Write an email | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
-| `POST /listings` | Write a product listing | [`write_copy`](https://skryvo.ai/docs/tools/write-copy/) |
 
 ## Videos
 

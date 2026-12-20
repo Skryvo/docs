@@ -34,7 +34,7 @@ The fix on the Fact Check card rewrites only the flagged sentences from the evid
 | Articles in the app | Research, the fact list, unsourced-figure removal, the cited-sentence check and the web check of uncited claims |
 | Articles from an agent | The same, without the web check of uncited claims |
 | Your own article | **Check my facts**, free, from the editor's strip |
-| Social posts, emails, ads, listings | A claim check against the brief and the brand's facts; claims none of them back are removed or flagged |
+| Social posts | A claim check against the brief and the brand's facts; claims none of them back are removed or flagged |
 
 ## What it does not do
 

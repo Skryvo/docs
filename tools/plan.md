@@ -76,7 +76,6 @@ The reply:
     "total_items": 5,
     "blogs": 0,
     "social_posts": 5,
-    "emails": 0,
     "repurposed": 0
   }
 }

@@ -1,13 +1,13 @@
 # Repurposing a piece
 
-> Turn an article or post into native posts for other platforms and a newsletter, in the brand's voice.
+> Turn an article or post into native posts for other platforms, in the brand's voice.
 
-**Repurpose** turns a finished piece, such as an article, into posts for other platforms and an email newsletter, each written for its own place in the brand's voice and keeping the piece's facts.
+**Repurpose** turns a finished piece, such as an article, into posts for other platforms, each written for its own place in the brand's voice and keeping the piece's facts.
 
 ## Repurpose a piece
 
 1. Open the piece and choose **Repurpose**.
-2. Pick the targets: Instagram, TikTok, Facebook, LinkedIn, X, Bluesky, Threads, Pinterest or an email newsletter. Ones already written for this piece are listed under "Already written".
+2. Pick the targets: Instagram, TikTok, Facebook, LinkedIn, X, Bluesky, Threads or Pinterest. Ones already written for this piece are listed under "Already written".
 3. With two or more brands, **Write as** picks the brand.
 4. The button names how many platforms it writes for. Each result opens in the composer like any post, ready to schedule.
 

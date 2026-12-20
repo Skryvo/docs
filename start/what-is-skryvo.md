@@ -2,7 +2,7 @@
 
 > One app that learns a brand once, then writes, checks, designs, schedules and publishes its content.
 
-Skryvo is an AI content platform for founders, marketers and agencies. It learns a brand once (its voice, its look, its photos and its facts), then writes social posts, blog articles, emails, ad copy and product listings in that voice, designs their pictures, puts posts on one calendar and publishes them to the accounts the person connected. Everything it does in the app, an AI agent such as Claude, ChatGPT or Cursor can do too, and so can a script through the REST API.
+Skryvo is an AI content platform for founders, marketers and agencies. It learns a brand once (its voice, its look, its photos and its facts), then writes social posts and blog articles in that voice, designs their pictures, puts posts on one calendar and publishes them to the accounts the person connected. Everything it does in the app, an AI agent such as Claude, ChatGPT or Cursor can do too, and so can a script through the REST API.
 
 ## What it does
 
@@ -25,7 +25,7 @@ Live today: LinkedIn, X, Facebook Page, Instagram, Threads, Bluesky, Mastodon, P
 ## Three ways to use it
 
 1. **The app** at https://app.skryvo.ai, in 20 languages.
-2. **An AI agent.** Connect Claude, ChatGPT, Cursor, VS Code or any MCP client to `https://api.skryvo.ai/mcp`. The agent gets 26 tools, and every post it places waits for your yes before it goes out. See [Connect an agent](https://skryvo.ai/docs/agents/connect/).
+2. **An AI agent.** Connect Claude, ChatGPT, Cursor, VS Code or any MCP client to `https://api.skryvo.ai/mcp`. The agent gets 25 tools, and every post it places waits for your yes before it goes out. See [Connect an agent](https://skryvo.ai/docs/agents/connect/).
 3. **The REST API** at `https://api.skryvo.ai/api/v1/agent`, with a route for every tool, with an API key. See the [API overview](https://skryvo.ai/docs/api/overview/).
 
 ## What it does not do
