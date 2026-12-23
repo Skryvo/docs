@@ -2,7 +2,7 @@
 
 > What Skryvo posts to Discord, its limits, how to connect it, and why a post can fail.
 
-Discord can't schedule a message itself, but Skryvo can. Pick a channel on Discord's own consent page, write the message or ask your AI agent for one, and choose a time; Skryvo posts it there with its images, up to Discord's 2,000 characters. No bot joins your server.
+Discord is testing scheduled messages with a small, random group of users: if you have the beta, click the + button beside the message box and pick a time. If you don't, Skryvo schedules messages to a server channel: pick the channel on Discord's own consent page, write the message or ask your AI agent for one, and choose a time. It posts with images, up to 2,000 characters, and no bot joins your server.
 
 ## What it can post
 
