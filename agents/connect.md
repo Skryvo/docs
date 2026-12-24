@@ -22,7 +22,7 @@ Each agent's step-by-step guide stays at its own page under [/agents/](https://s
 | Perplexity Computer | OAuth sign-in | [Set up Perplexity Computer](https://skryvo.ai/agents/perplexity/) |
 | Kimi Code | OAuth sign-in | [Set up Kimi Code](https://skryvo.ai/agents/kimi-code/) |
 | Muse | OAuth sign-in | [Set up Muse](https://skryvo.ai/agents/muse/) |
-| Windsurf | OAuth sign-in | [Set up Windsurf](https://skryvo.ai/agents/windsurf/) |
+| Devin Desktop | OAuth sign-in | [Set up Devin Desktop](https://skryvo.ai/agents/windsurf/) |
 | Manus | OAuth sign-in | [Set up Manus](https://skryvo.ai/agents/manus/) |
 | Cue | API key | [Set up Cue](https://skryvo.ai/agents/) |
 | DeepSeek | API key | [Set up DeepSeek](https://skryvo.ai/agents/deepseek/) |
