@@ -6,25 +6,27 @@ This is the shortest path from a new account to a post that is published and che
 
 ## 1. Sign up
 
-Create an account at https://app.skryvo.ai/signup with your email, Google or Bluesky. Setup opens on **Make your first post**.
+Create an account at https://app.skryvo.ai/signup with your email, Google or Bluesky. Setup opens on one question.
 
 ## 2. Pick where to start
 
-The screen asks one question: **What do you want to post about?**
+The screen asks **What do you want to do first?** Pick one of four answers; the others stay a click away.
 
 | Choice | What happens next |
 |---|---|
-| **Write my post** | Say who you are and what you want to tell people, in a sentence or two, and press it. Skryvo writes the post and designs its picture straight away. Check it, then schedule it (step 7). |
-| **Schedule a post I already have** | The post writer opens with a post for you to write. Pick the channels, paste or type the post, and schedule it (step 7). Your own words use no generation. |
-| **Start from my brand** | Setup goes on to three steps: **Brand**, **Channels** and **Plan** (steps 3 to 5). |
+| **Write a post for me** | Say what it is about, and add your website if you like, so the post sounds like you. Skryvo writes the post and designs its picture straight away; with a website it reads that first, for up to about 15 seconds. Check it, then schedule it (step 7). |
+| **Schedule a post I already have** | Paste the post, then pick the account and the time (step 7). Your own words use no generation. |
+| **Set up my brand first** | Give your website or a social account. Setup goes on to three steps: **Brand**, **Channels** and **Plan** (steps 3 to 5). |
+| **Make a picture** | Describe it, and the image page opens with your description in it. You make the picture there, so you see its credits first. |
 
-The first two choices end setup at once and start the 7-day trial on Hobby, for $0 and with no card. **Skip setup** ends setup the same way and opens your dashboard, which asks the same question until you make something.
+The other three choices end setup at once and start the 7-day trial on Hobby, for $0 and with no card. **Skip setup** ends setup the same way and opens your dashboard.
 
 ## 3. Let it read your brand
 
 In the **Brand** step, give your website's address. Skryvo reads its pages and builds the brand's kit: logo, colours, fonts, the photos it can use, and what the business does. Beside the kit it designs your first posts in a look made from all of it.
 
 - If the site does not say something outright, such as who you serve, Skryvo asks, with a few likely answers to pick from.
+- Under **Voice**, a sample post asks if it sounds like you, and the facts from your site wait for a yes where they can change. See [Brands and voice](https://skryvo.ai/docs/using/brands-and-voice/).
 - **Make it yours** changes the direction, a photo or the fonts. Two redesigns are free.
 - **Use this look** keeps the look. Every picture Skryvo designs for the brand from then on wears it.
 

@@ -5,7 +5,7 @@
 | Word | What it means in Skryvo |
 |---|---|
 | Brand | One business or person Skryvo writes for. A brand holds its voice, its kit (logo, colours, fonts), its look, its own photos, its facts, its channels and its calendar. Plans set how many brands an account holds. |
-| Voice | How a brand writes: a style guide, its terms and approved examples, read from the website and the writing samples you add. Every writer uses it. A voice with no examples says so instead of guessing. |
+| Voice | How a brand writes: a style guide, its terms and approved examples, read from the website and the writing samples you add. Every writer uses it. You judge a sample post, and what you say is off becomes a rule. A voice with no examples says so instead of guessing. |
 | Kit | The brand's logo, colour roles and fonts, read from its site and editable under Brands › Design. |
 | Look | The design every picture for a brand is made in: picture style, layout, where the title and logo sit. It is shown as three designed posts. |
 | Kept look | The look you chose with **Use this look** (or an agent's [`brand_look`](https://skryvo.ai/docs/tools/brand-look/) with `keep`). Pictures are designed in it until you change it. |

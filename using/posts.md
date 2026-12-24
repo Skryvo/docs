@@ -34,7 +34,7 @@ Each issue has a **Fix** button. A fix rewrites only the part the issue is in, s
 
 ## The claim check
 
-A post carries no links, so it is checked against what the writer was given: your brief, the brand's facts and the search facts for the topic. A figure, a rating, a guarantee, a safety claim, a customer story, a deadline or a product feature that none of those back is removed before you see the post. See [How a claim is checked](https://skryvo.ai/docs/using/fact-checking/).
+A post carries no links, so it is checked against what the writer was given: your brief, the brand's facts and the search facts for the topic. A figure, a rating, a guarantee, a safety claim, a customer story, a deadline or a product feature that none of those back is removed before you see the post. Search facts count only for what the post says about others: a time, price or count about the brand has to come from your brief, the brand's facts or a page you linked. The check catches what it recognises, so read the post too. See [How a claim is checked](https://skryvo.ai/docs/using/fact-checking/).
 
 ## Limits
 

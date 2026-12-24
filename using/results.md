@@ -2,7 +2,11 @@
 
 > How Skryvo reads each published post at fixed checkpoints, finds what worked and suggests when to post.
 
-The **Performance** page reports how your published posts and articles did: reach, engagement rate, clicks and posts measured, a trend, each channel, best times, each post and search.
+The **Performance** page opens with one sentence on what happened, then what is worth doing next, then the numbers behind it: views each day, every post, every account and search.
+
+Each Monday an email tells you the same about last week when there is news, such as a post that did far better than usual, with what went out, what is scheduled and what waits for approval. **Settings › Notifications › Your week** turns it off.
+
+A post is compared only with the usual post of the account it went out on, so a small account is never measured against a large one. "Usual" is the middle of an account's latest posts, and it appears once there are 8 of them. When a post does far better than usual, **Draft the follow-up** starts the next one from it.
 
 ## When numbers are read
 
@@ -28,11 +32,11 @@ Links in posts to LinkedIn, Facebook, X, Threads, Mastodon and Pinterest carry t
 
 ## Findings
 
-Findings are computed from your own posts, never written by AI: whether a question opening, a length, a weekday, a time of day or a channel did better. A finding needs five posts on each side and a 30% gap; the strongest three show, each with the posts behind it and an action such as **Write 3 like this**.
+Findings are computed from your own posts, never written by AI: whether a question opening, a length, a weekday or a time of day did better. A finding needs 8 posts on each side, each seen by 100 people or more, a 30% gap, and a check that luck alone would almost never give the same result. The strongest three show, each with the number of posts behind it and an action such as **Write 3 like this**. Until then the page says that nothing is proven yet.
 
 ## Best times
 
-For each channel, the hour with the best engagement rate among its own posts, once it has 8 or more posts and 3 at that hour. Applying them makes the calendar start new posts at those hours.
+For each channel, the hour its own posts prove, by the same test as a finding: at least 8 posts at that hour and 8 at other hours. Applying them makes the calendar start new posts at those hours.
 
 ## Share and export
 
