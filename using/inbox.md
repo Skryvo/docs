@@ -78,14 +78,15 @@ Read the draft, change it if you want, then press **Approve and send**: it goes 
 
 - Give a message to someone, add tags and leave **Team notes** only your team sees.
 - A marker shows when someone else is looking at or replying to the same message.
-- Comments under one post are grouped under its title, with **Show more under this post** for the rest of the thread.
+- An open message shows the post it was written under, with the rest of that thread one press away.
+- **Needs you** lists what is late first, then today, then later. On a computer, the next message opens when you finish one.
 - **Filter** by brand, channel, kind, status, category, who has it, or whether it was written to your accounts or found by listening, and save the filters as a view.
-- **Select** marks many messages done or ignored at once. On a computer, keyboard shortcuts move through the list, write, approve and send.
+- **Select**, or **Pick all** beside a heading, closes many messages at once. On a computer, keyboard shortcuts move through the list, write, approve and send.
 - Hide a comment from public view on Instagram and Facebook, where the platform allows it.
 
 ## Inbox setup
 
-Admins and the owner open **Inbox setup** from the gear:
+Admins and the owner open **Inbox setup** from the menu above the list:
 
 - **Reply times** per brand.
 - **Rules**: when a new message matches a kind, category, channel, tone or words it contains, tag it, give it to someone, hide it where the platform allows, or draft a saved reply. A rule never sends anything, and never hides a money, legal or complaint thread.
