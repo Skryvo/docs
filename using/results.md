@@ -4,6 +4,8 @@
 
 The **Performance** page opens with one sentence on what happened, then what is worth doing next, then the numbers behind it: views each day, every post, every account and search.
 
+When a post did far better than usual in the last 14 days, **Draft the follow-up** writes the next one on the same account and puts it at your next free time. It uses one generation, says only what the earlier post and your brand's facts say, and leaves out any offer or date in the earlier post. **Review it** opens the draft: it goes out only after you approve it. One post gets one follow-up. The Free plan has no calendar, so there the button opens the writer with the idea filled in.
+
 Each Monday an email tells you the same about last week when there is news, such as a post that did far better than usual, with what went out, what is scheduled and what waits for approval. **Settings › Notifications › Your week** turns it off.
 
 A post is compared only with the usual post of the account it went out on, so a small account is never measured against a large one. "Usual" is the middle of an account's latest posts, and it appears once there are 8 of them. When a post does far better than usual, **Draft the follow-up** starts the next one from it.

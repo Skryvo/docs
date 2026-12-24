@@ -30,6 +30,7 @@ The database, sign-in and file storage run on Google Cloud and Firebase. The API
 | What | How long |
 |---|---|
 | Your account and content | As long as you have the account, unless you delete it sooner. |
+| A brand you delete | Its photos, voice, facts, styles and inbox are erased within minutes. The posts, articles and designs made with it stay until you delete them, with any photo they show. |
 | A connected channel's token | Until you disconnect it, which deletes the token at once. |
 | Free tools on skryvo.ai | Free articles and pictures are deleted 30 days after they are made. A post or picture you take to Skryvo with Schedule this post or Use it in a post waits 7 days, or 30 days once you sign up; a waiting picture is kept until then. |
 | A webhook delivery | Its event's body, for 30 days, so the deliveries route can show it. |
