@@ -26,7 +26,7 @@ The writer is told to type no figure or link it was not handed. A figure no sour
 
 ## The score
 
-The article score has six weighted parts and no AI-detection or human-likelihood number. The **SEO** check is free and lists each issue: the phrase missing from the title, no meta description, no links to sources, the heading structure, the length. **Improve** fixes them and saves a new version; an article's first improvement is free and each one after uses one generation.
+The article score has six weighted parts and no AI-detection or human-likelihood number. The **SEO** check is free. More than half of its score is how well the article answers what people search for around your phrase, read from Google's own results; the rest is the title, the phrase where readers look, links and sources, the meta description, and headings and picture descriptions. It names what costs the most points first. An article about something else, a pasted list of keywords or the same text repeated scores low, and length alone wins nothing. It scores the article, not your site, so it is not a promise of a ranking. **Improve** fixes them and saves a new version; an article's first improvement is free and each one after uses one generation.
 
 ## Copy, export and publish
 
